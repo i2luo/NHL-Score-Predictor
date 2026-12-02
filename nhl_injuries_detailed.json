@@ -1,12 +1,22 @@
 [
   {
-    "player": "Brossoit, Laurent",
+    "player": "Carlsson, Leo",
     "team": "ANA",
     "team_name": "Anaheim Ducks",
-    "timeline": "Day to Day",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Upper Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "McQueen, Roger",
+    "team": "ANA",
+    "team_name": "Anaheim Ducks",
+    "timeline": "Out",
     "status": "OUT",
     "reason": "Illness",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -16,17 +26,17 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
-    "player": "Carlsson, Leo",
-    "team": "ANA",
-    "team_name": "Anaheim Ducks",
-    "timeline": "Injured Reserve",
+    "player": "Mittelstadt, Casey",
+    "team": "BOS",
+    "team_name": "Boston Bruins",
+    "timeline": "Day to Day",
     "status": "OUT",
-    "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "reason": "Lower Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -35,8 +45,8 @@
     "team_name": "Boston Bruins",
     "timeline": "Injured Reserve",
     "status": "OUT",
-    "reason": "Hand",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "reason": "Wrist",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -46,7 +56,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -56,7 +66,7 @@
     "timeline": "Out",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -66,7 +76,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Undisclosed",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -76,7 +86,17 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Undisclosed",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Grzelcyk, Matt",
+    "team": "BUF",
+    "team_name": "Buffalo Sabres",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Lower Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -85,8 +105,8 @@
     "team_name": "Calgary Flames",
     "timeline": "Injured Reserve",
     "status": "OUT",
-    "reason": "Hip",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "reason": "Undisclosed",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -96,7 +116,7 @@
     "timeline": "Out",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -106,37 +126,37 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Achilles",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
     "player": "Ehlers, Nikolaj",
     "team": "CAR",
     "team_name": "Carolina Hurricanes",
-    "timeline": "Out",
+    "timeline": "Day to Day",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
     "player": "Stankoven, Logan",
     "team": "CAR",
     "team_name": "Carolina Hurricanes",
-    "timeline": "Out",
+    "timeline": "Day to Day",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
     "player": "Bertuzzi, Tyler",
     "team": "CHI",
     "team_name": "Chicago Blackhawks",
-    "timeline": "Out",
+    "timeline": "Day to Day",
     "status": "OUT",
     "reason": "Illness",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -146,7 +166,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -156,7 +176,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Shoulder",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -166,27 +186,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
-    "source": "espn"
-  },
-  {
-    "player": "Necas, Martin",
-    "team": "COL",
-    "team_name": "Colorado Avalanche",
-    "timeline": "Day to Day",
-    "status": "OUT",
-    "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
-    "source": "espn"
-  },
-  {
-    "player": "MacKinnon, Nathan",
-    "team": "COL",
-    "team_name": "Colorado Avalanche",
-    "timeline": "Injured Reserve",
-    "status": "OUT",
-    "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -196,27 +196,57 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Necas, Martin",
+    "team": "COL",
+    "team_name": "Colorado Avalanche",
+    "timeline": "Out",
+    "status": "OUT",
+    "reason": "Upper Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "MacKinnon, Nathan",
+    "team": "COL",
+    "team_name": "Colorado Avalanche",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Lower Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Manson, Josh",
+    "team": "COL",
+    "team_name": "Colorado Avalanche",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Ankle",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
     "player": "Mateychuk, Denton",
     "team": "CBJ",
     "team_name": "Columbus Blue Jackets",
-    "timeline": "Out",
+    "timeline": "Day to Day",
     "status": "OUT",
     "reason": "Concussion",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
-    "player": "Hintz, Roope",
+    "player": "Faksa, Radek",
     "team": "DAL",
     "team_name": "Dallas Stars",
-    "timeline": "Day to Day",
+    "timeline": "Out",
     "status": "OUT",
-    "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "reason": "Lower Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -226,7 +256,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Leg",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -236,7 +266,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -246,7 +276,27 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Abdomen",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Edvinsson, Simon",
+    "team": "DET",
+    "team_name": "Detroit Red Wings",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Contract Dispute",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Appleton, Mason",
+    "team": "DET",
+    "team_name": "Detroit Red Wings",
+    "timeline": "Out",
+    "status": "OUT",
+    "reason": "Undisclosed",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -256,7 +306,7 @@
     "timeline": "Out",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -266,17 +316,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
-    "source": "espn"
-  },
-  {
-    "player": "Dach, Colton",
-    "team": "EDM",
-    "team_name": "Edmonton Oilers",
-    "timeline": "Out",
-    "status": "OUT",
-    "reason": "Undisclosed",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -286,7 +326,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Knee",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -296,7 +336,7 @@
     "timeline": "Out",
     "status": "OUT",
     "reason": "Impaired Vision",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -306,7 +346,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Undisclosed",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -316,7 +356,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Knee",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -326,7 +366,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Undisclosed",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -336,7 +376,17 @@
     "timeline": "Out",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Gadjovich, Jonah",
+    "team": "FLA",
+    "team_name": "Florida Panthers",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Neck",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -346,7 +396,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Hand",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -356,27 +406,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
-    "source": "espn"
-  },
-  {
-    "player": "Yurov, Danila",
-    "team": "MIN",
-    "team_name": "Minnesota Wild",
-    "timeline": "Out",
-    "status": "OUT",
-    "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
-    "source": "espn"
-  },
-  {
-    "player": "Maatta, Olli",
-    "team": "MIN",
-    "team_name": "Minnesota Wild",
-    "timeline": "Injured Reserve",
-    "status": "OUT",
-    "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -386,27 +416,47 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Yurov, Danila",
+    "team": "MIN",
+    "team_name": "Minnesota Wild",
+    "timeline": "Out",
+    "status": "OUT",
+    "reason": "Upper Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Maatta, Olli",
+    "team": "MIN",
+    "team_name": "Minnesota Wild",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Upper Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
     "player": "Guhle, Kaiden",
     "team": "MTL",
     "team_name": "Montreal Canadiens",
-    "timeline": "Out",
+    "timeline": "Day to Day",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
     "player": "Bolduc, Zack",
     "team": "MTL",
     "team_name": "Montreal Canadiens",
-    "timeline": "Out",
+    "timeline": "Day to Day",
     "status": "OUT",
     "reason": "Undisclosed",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -416,7 +466,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -426,7 +476,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -436,7 +486,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -446,7 +496,17 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Undisclosed",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Bratt, Jesper",
+    "team": "NJD",
+    "team_name": "New Jersey Devils",
+    "timeline": "Out",
+    "status": "OUT",
+    "reason": "Upper Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -456,7 +516,27 @@
     "timeline": "Suspension",
     "status": "OUT",
     "reason": "Suspension",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Mantha, Anthony",
+    "team": "NJD",
+    "team_name": "New Jersey Devils",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Neck",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Kovacevic, Johnathan",
+    "team": "NJD",
+    "team_name": "New Jersey Devils",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Ankle",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -466,7 +546,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -476,7 +556,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Knee",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -486,7 +566,17 @@
     "timeline": "Out",
     "status": "OUT",
     "reason": "Shoulder",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Romanov, Alexander",
+    "team": "NYI",
+    "team_name": "New York Islanders",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Knee",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -496,7 +586,17 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Bjorkstrand, Oliver",
+    "team": "NYR",
+    "team_name": "New York Rangers",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Upper Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -506,7 +606,27 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Veleno, Joe",
+    "team": "NYR",
+    "team_name": "New York Rangers",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Lower Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Shesterkin, Igor",
+    "team": "NYR",
+    "team_name": "New York Rangers",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Knee",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -516,7 +636,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Undisclosed",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -526,7 +646,37 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Foegele, Warren",
+    "team": "OTT",
+    "team_name": "Ottawa Senators",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Knee",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Eklund, William",
+    "team": "OTT",
+    "team_name": "Ottawa Senators",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Ankle",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Grebenkin, Nikita",
+    "team": "PHI",
+    "team_name": "Philadelphia Flyers",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Back",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -536,7 +686,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Undisclosed",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -546,7 +696,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -556,7 +706,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -566,17 +716,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Knee",
-    "scraped_date": "2026-12-01T06:31:11.140860",
-    "source": "espn"
-  },
-  {
-    "player": "Trouba, Jacob",
-    "team": "SJS",
-    "team_name": "San Jose Sharks",
-    "timeline": "Day to Day",
-    "status": "OUT",
-    "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -586,7 +726,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -596,7 +736,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -606,7 +746,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -616,7 +756,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -626,7 +766,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -636,7 +776,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -646,7 +786,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -656,17 +796,17 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
-    "player": "Snuggerud, Jimmy",
-    "team": "STL",
-    "team_name": "St. Louis Blues",
+    "player": "McCann, Jared",
+    "team": "SEA",
+    "team_name": "Seattle Kraken",
     "timeline": "Injured Reserve",
     "status": "OUT",
-    "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "reason": "Lower Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -676,7 +816,27 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Snuggerud, Jimmy",
+    "team": "STL",
+    "team_name": "St. Louis Blues",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Upper Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Krug, Torey",
+    "team": "STL",
+    "team_name": "St. Louis Blues",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Ankle",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -686,47 +846,57 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Neck",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
-    "player": "Hedman, Victor",
-    "team": "TBL",
-    "team_name": "Tampa Bay Lightning",
-    "timeline": "Day to Day",
+    "player": "Tucker, Tyler",
+    "team": "STL",
+    "team_name": "St. Louis Blues",
+    "timeline": "Injured Reserve",
     "status": "OUT",
-    "reason": "Undisclosed",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "reason": "Knee",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
     "player": "Cernak, Erik",
     "team": "TBL",
     "team_name": "Tampa Bay Lightning",
-    "timeline": "Day to Day",
+    "timeline": "Out",
     "status": "OUT",
     "reason": "Illness",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
-    "player": "Hagel, Brandon",
+    "player": "Hedman, Victor",
     "team": "TBL",
     "team_name": "Tampa Bay Lightning",
-    "timeline": "Day to Day",
+    "timeline": "Out",
     "status": "OUT",
-    "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "reason": "Undisclosed",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
     "player": "Kucherov, Nikita",
     "team": "TBL",
     "team_name": "Tampa Bay Lightning",
-    "timeline": "Day to Day",
+    "timeline": "Out",
     "status": "OUT",
     "reason": "Undisclosed",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Hagel, Brandon",
+    "team": "TBL",
+    "team_name": "Tampa Bay Lightning",
+    "timeline": "Out",
+    "status": "OUT",
+    "reason": "Lower Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -736,7 +906,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -746,7 +916,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Shoulder",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -756,7 +926,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -766,7 +936,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -776,7 +946,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Undisclosed",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -786,7 +956,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -796,7 +966,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Back",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -806,7 +976,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Elbow",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -816,7 +986,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Shoulder",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -826,7 +996,27 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Knee",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Cooley, Logan",
+    "team": "UTA",
+    "team_name": "Utah Mammoth",
+    "timeline": "Day to Day",
+    "status": "OUT",
+    "reason": "Undisclosed",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "But, Daniil",
+    "team": "UTA",
+    "team_name": "Utah Mammoth",
+    "timeline": "Day to Day",
+    "status": "OUT",
+    "reason": "Undisclosed",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -836,27 +1026,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
-    "source": "espn"
-  },
-  {
-    "player": "But, Daniil",
-    "team": "UTA",
-    "team_name": "Utah Mammoth",
-    "timeline": "Out",
-    "status": "OUT",
-    "reason": "Undisclosed",
-    "scraped_date": "2026-12-01T06:31:11.140860",
-    "source": "espn"
-  },
-  {
-    "player": "Cooley, Logan",
-    "team": "UTA",
-    "team_name": "Utah Mammoth",
-    "timeline": "Out",
-    "status": "OUT",
-    "reason": "Undisclosed",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -866,7 +1036,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -876,7 +1046,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -886,7 +1056,17 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Schmidt, Nate",
+    "team": "UTA",
+    "team_name": "Utah Mammoth",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Upper Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -896,7 +1076,27 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Shoulder",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Pettersson, Elias N.",
+    "team": "VAN",
+    "team_name": "Vancouver Canucks",
+    "timeline": "Out",
+    "status": "OUT",
+    "reason": "Upper Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Buium, Zeev",
+    "team": "VAN",
+    "team_name": "Vancouver Canucks",
+    "timeline": "Out",
+    "status": "OUT",
+    "reason": "Lower Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -906,17 +1106,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
-    "source": "espn"
-  },
-  {
-    "player": "Pettersson, Elias N.",
-    "team": "VAN",
-    "team_name": "Vancouver Canucks",
-    "timeline": "Day to Day",
-    "status": "OUT",
-    "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -926,7 +1116,17 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Gallagher, Brendan",
+    "team": "VAN",
+    "team_name": "Vancouver Canucks",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Lower Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -936,7 +1136,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Undisclosed",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -946,27 +1146,37 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Undisclosed",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
-    "player": "Chychrun, Jakob",
-    "team": "WSH",
-    "team_name": "Washington Capitals",
+    "player": "Demko, Thatcher",
+    "team": "VAN",
+    "team_name": "Vancouver Canucks",
     "timeline": "Injured Reserve",
     "status": "OUT",
-    "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "reason": "Hip",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
-    "player": "Kyrou, Jordan",
-    "team": "WSH",
-    "team_name": "Washington Capitals",
-    "timeline": "Injured Reserve",
+    "player": "Connelly, Trevor",
+    "team": "VEG",
+    "team_name": "Vegas Golden Knights",
+    "timeline": "Day to Day",
+    "status": "OUT",
+    "reason": "Lower Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Stone, Mark",
+    "team": "VEG",
+    "team_name": "Vegas Golden Knights",
+    "timeline": "Out",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -976,7 +1186,37 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Knee",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Chychrun, Jakob",
+    "team": "WSH",
+    "team_name": "Washington Capitals",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Upper Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Kyrou, Jordan",
+    "team": "WSH",
+    "team_name": "Washington Capitals",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Upper Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "DeMelo, Dylan",
+    "team": "WPG",
+    "team_name": "Winnipeg Jets",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Lower Body",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -986,7 +1226,7 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Upper Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   },
   {
@@ -996,7 +1236,17 @@
     "timeline": "Injured Reserve",
     "status": "OUT",
     "reason": "Lower Body",
-    "scraped_date": "2026-12-01T06:31:11.140860",
+    "scraped_date": "2026-12-02T13:38:41.898722",
+    "source": "espn"
+  },
+  {
+    "player": "Bjugstad, Nick",
+    "team": "WPG",
+    "team_name": "Winnipeg Jets",
+    "timeline": "Injured Reserve",
+    "status": "OUT",
+    "reason": "Pectoral",
+    "scraped_date": "2026-12-02T13:38:41.898722",
     "source": "espn"
   }
 ]
