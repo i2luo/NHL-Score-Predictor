@@ -1,32 +1,7 @@
 {
-  "game-2026-12-21-CAR-VEG": {
-    "win_probability": 17.5,
-    "predicted_goals": 2.68,
-    "success": true
-  },
-  "game-2026-12-21-CBJ-PHI": {
-    "win_probability": 60.3,
-    "predicted_goals": 2.51,
-    "success": true
-  },
-  "game-2026-12-21-STL-FLA": {
-    "win_probability": 84.9,
-    "predicted_goals": 2.44,
-    "success": true
-  },
-  "game-2026-12-21-WSH-TOR": {
-    "win_probability": 37.4,
-    "predicted_goals": 3.46,
-    "success": true
-  },
-  "game-2026-12-21-UTA-VAN": {
-    "win_probability": 63.4,
-    "predicted_goals": 2.57,
-    "success": true
-  },
   "game-2026-12-22-VEG-ANA": {
-    "win_probability": 69.1,
-    "predicted_goals": 3.62,
+    "win_probability": 47.9,
+    "predicted_goals": 3.63,
     "success": true
   },
   "game-2026-12-22-BOS-NYI": {
@@ -40,8 +15,8 @@
     "success": true
   },
   "game-2026-12-22-MTL-CBJ": {
-    "win_probability": 49.6,
-    "predicted_goals": 2.83,
+    "win_probability": 49.1,
+    "predicted_goals": 2.8,
     "success": true
   },
   "game-2026-12-22-CGY-DAL": {
@@ -50,8 +25,8 @@
     "success": true
   },
   "game-2026-12-22-TOR-DET": {
-    "win_probability": 79.9,
-    "predicted_goals": 3.2,
+    "win_probability": 85.6,
+    "predicted_goals": 3.3,
     "success": true
   },
   "game-2026-12-22-LAK-MIN": {
@@ -75,13 +50,13 @@
     "success": true
   },
   "game-2026-12-22-STL-TBL": {
-    "win_probability": 44.2,
-    "predicted_goals": 2.84,
+    "win_probability": 38.8,
+    "predicted_goals": 2.72,
     "success": true
   },
   "game-2026-12-26-NYI-BOS": {
     "win_probability": 27.9,
-    "predicted_goals": 2.88,
+    "predicted_goals": 2.59,
     "success": true
   },
   "game-2026-12-26-NJD-BUF": {
@@ -90,18 +65,18 @@
     "success": true
   },
   "game-2026-12-26-PIT-CAR": {
-    "win_probability": 68.9,
-    "predicted_goals": 3.23,
+    "win_probability": 52.9,
+    "predicted_goals": 3.28,
     "success": true
   },
   "game-2026-12-26-CBJ-WSH": {
-    "win_probability": 91.7,
-    "predicted_goals": 3.43,
+    "win_probability": 95.3,
+    "predicted_goals": 3.51,
     "success": true
   },
   "game-2026-12-26-VAN-CGY": {
-    "win_probability": 59.9,
-    "predicted_goals": 3.45,
+    "win_probability": 38.2,
+    "predicted_goals": 3.38,
     "success": true
   },
   "game-2026-12-26-DET-NSH": {
@@ -110,13 +85,13 @@
     "success": true
   },
   "game-2026-12-26-TBL-FLA": {
-    "win_probability": 45.9,
-    "predicted_goals": 2.15,
+    "win_probability": 41.7,
+    "predicted_goals": 3.58,
     "success": true
   },
   "game-2026-12-26-UTA-LAK": {
-    "win_probability": 91.6,
-    "predicted_goals": 2.98,
+    "win_probability": 89.4,
+    "predicted_goals": 2.88,
     "success": true
   },
   "game-2026-12-26-WPG-MIN": {
@@ -125,13 +100,13 @@
     "success": true
   },
   "game-2026-12-26-TOR-MTL": {
-    "win_probability": 64.6,
-    "predicted_goals": 3.13,
+    "win_probability": 62.8,
+    "predicted_goals": 3.1,
     "success": true
   },
   "game-2026-12-26-VEG-SJS": {
-    "win_probability": 72.4,
-    "predicted_goals": 3.82,
+    "win_probability": 55.7,
+    "predicted_goals": 3.75,
     "success": true
   },
   "game-2026-12-27-COL-ANA": {
@@ -145,17 +120,17 @@
     "success": true
   },
   "game-2026-12-27-EDM-CBJ": {
-    "win_probability": 59.6,
-    "predicted_goals": 3.24,
+    "win_probability": 55,
+    "predicted_goals": 2.9,
     "success": true
   },
   "game-2026-12-27-PHI-CHI": {
-    "win_probability": 59.9,
-    "predicted_goals": 2.3,
+    "win_probability": 38,
+    "predicted_goals": 2.27,
     "success": true
   },
   "game-2026-12-27-DAL-MTL": {
-    "win_probability": 45,
+    "win_probability": 46.2,
     "predicted_goals": 3.25,
     "success": true
   },
@@ -165,8 +140,8 @@
     "success": true
   },
   "game-2026-12-27-NYR-STL": {
-    "win_probability": 57.7,
-    "predicted_goals": 3.19,
+    "win_probability": 31.2,
+    "predicted_goals": 2.95,
     "success": true
   },
   "game-2026-12-28-DET-BUF": {
@@ -175,28 +150,28 @@
     "success": true
   },
   "game-2026-12-28-TBL-CAR": {
-    "win_probability": 55.3,
-    "predicted_goals": 3.61,
+    "win_probability": 40,
+    "predicted_goals": 3.04,
     "success": true
   },
   "game-2026-12-28-EDM-WSH": {
-    "win_probability": 78.7,
-    "predicted_goals": 3.86,
+    "win_probability": 94.3,
+    "predicted_goals": 3.61,
     "success": true
   },
   "game-2026-12-28-NSH-FLA": {
-    "win_probability": 57.6,
-    "predicted_goals": 2.43,
+    "win_probability": 34.5,
+    "predicted_goals": 3.45,
     "success": true
   },
   "game-2026-12-28-LAK-VAN": {
-    "win_probability": 30.2,
-    "predicted_goals": 2.19,
+    "win_probability": 71.3,
+    "predicted_goals": 2.51,
     "success": true
   },
   "game-2026-12-28-VEG-MIN": {
-    "win_probability": 46.1,
-    "predicted_goals": 3.02,
+    "win_probability": 39.6,
+    "predicted_goals": 2.63,
     "success": true
   },
   "game-2026-12-28-SJS-WPG": {
@@ -205,18 +180,18 @@
     "success": true
   },
   "game-2026-12-29-TOR-ANA": {
-    "win_probability": 72.3,
-    "predicted_goals": 2.71,
+    "win_probability": 72.7,
+    "predicted_goals": 2.79,
     "success": true
   },
   "game-2026-12-29-CAR-PIT": {
-    "win_probability": 32,
-    "predicted_goals": 1.94,
+    "win_probability": 29.3,
+    "predicted_goals": 1.72,
     "success": true
   },
   "game-2026-12-29-CBJ-MTL": {
-    "win_probability": 76.1,
-    "predicted_goals": 2.99,
+    "win_probability": 76,
+    "predicted_goals": 2.98,
     "success": true
   },
   "game-2026-12-29-SJS-CGY": {
@@ -225,18 +200,18 @@
     "success": true
   },
   "game-2026-12-29-VEG-CHI": {
-    "win_probability": 16.5,
-    "predicted_goals": 2.43,
+    "win_probability": 22.7,
+    "predicted_goals": 2.62,
     "success": true
   },
   "game-2026-12-29-STL-COL": {
-    "win_probability": 91.6,
-    "predicted_goals": 4.24,
+    "win_probability": 90.4,
+    "predicted_goals": 4.15,
     "success": true
   },
   "game-2026-12-29-DAL-OTT": {
-    "win_probability": 6.9,
-    "predicted_goals": 1.98,
+    "win_probability": 9.6,
+    "predicted_goals": 2.02,
     "success": true
   },
   "game-2026-12-29-DET-NYR": {
@@ -245,8 +220,8 @@
     "success": true
   },
   "game-2026-12-29-NJD-UTA": {
-    "win_probability": 39.4,
-    "predicted_goals": 1.92,
+    "win_probability": 28.2,
+    "predicted_goals": 1.71,
     "success": true
   },
   "game-2026-12-29-NSH-TBL": {
@@ -255,43 +230,43 @@
     "success": true
   },
   "game-2026-12-29-PHI-SEA": {
-    "win_probability": 7.6,
-    "predicted_goals": 3.22,
+    "win_probability": 10.9,
+    "predicted_goals": 3.23,
     "success": true
   },
   "game-2026-12-30-EDM-BOS": {
     "win_probability": 20,
-    "predicted_goals": 3.8,
+    "predicted_goals": 3.54,
     "success": true
   },
   "game-2026-12-30-BUF-FLA": {
-    "win_probability": 59,
-    "predicted_goals": 2,
+    "win_probability": 45.6,
+    "predicted_goals": 3.26,
     "success": true
   },
   "game-2026-12-30-TOR-LAK": {
-    "win_probability": 77.9,
-    "predicted_goals": 2.89,
+    "win_probability": 84.9,
+    "predicted_goals": 2.68,
     "success": true
   },
   "game-2026-12-30-WSH-NYI": {
-    "win_probability": 74.6,
-    "predicted_goals": 3.18,
+    "win_probability": 76.1,
+    "predicted_goals": 3.22,
     "success": true
   },
   "game-2026-12-30-SEA-VAN": {
-    "win_probability": 43.8,
-    "predicted_goals": 2.43,
+    "win_probability": 69.2,
+    "predicted_goals": 2.81,
     "success": true
   },
   "game-2026-12-31-CAR-DET": {
-    "win_probability": 63.6,
-    "predicted_goals": 3.4,
+    "win_probability": 60.9,
+    "predicted_goals": 3.37,
     "success": true
   },
   "game-2026-12-31-WSH-CBJ": {
-    "win_probability": 51.5,
-    "predicted_goals": 3.09,
+    "win_probability": 54.2,
+    "predicted_goals": 2.67,
     "success": true
   },
   "game-2026-12-31-WPG-CGY": {
@@ -300,8 +275,8 @@
     "success": true
   },
   "game-2026-12-31-COL-UTA": {
-    "win_probability": 17.7,
-    "predicted_goals": 2.44,
+    "win_probability": 15.8,
+    "predicted_goals": 2.19,
     "success": true
   },
   "game-2026-12-31-NYR-DAL": {
@@ -315,13 +290,13 @@
     "success": true
   },
   "game-2026-12-31-PIT-OTT": {
-    "win_probability": 35.8,
-    "predicted_goals": 1.66,
+    "win_probability": 49,
+    "predicted_goals": 1.69,
     "success": true
   },
   "game-2026-12-31-STL-VEG": {
-    "win_probability": 55.7,
-    "predicted_goals": 3.65,
+    "win_probability": 66,
+    "predicted_goals": 3.3,
     "success": true
   },
   "game-2027-01-01-NJD-ANA": {
@@ -335,8 +310,8 @@
     "success": true
   },
   "game-2027-01-01-FLA-NSH": {
-    "win_probability": 41.5,
-    "predicted_goals": 3.47,
+    "win_probability": 54,
+    "predicted_goals": 2.93,
     "success": true
   },
   "game-2027-01-01-MIN-PIT": {
@@ -345,13 +320,13 @@
     "success": true
   },
   "game-2027-01-01-PHI-SJS": {
-    "win_probability": 95.8,
-    "predicted_goals": 4.41,
+    "win_probability": 82.8,
+    "predicted_goals": 4.34,
     "success": true
   },
   "game-2027-01-02-BOS-CBJ": {
-    "win_probability": 59.9,
-    "predicted_goals": 3.1,
+    "win_probability": 49,
+    "predicted_goals": 2.68,
     "success": true
   },
   "game-2027-01-02-BUF-TBL": {
@@ -360,8 +335,8 @@
     "success": true
   },
   "game-2027-01-02-NSH-CAR": {
-    "win_probability": 64.3,
-    "predicted_goals": 3.4,
+    "win_probability": 45.3,
+    "predicted_goals": 3.44,
     "success": true
   },
   "game-2027-01-02-CGY-WPG": {
@@ -375,8 +350,8 @@
     "success": true
   },
   "game-2027-01-02-COL-VEG": {
-    "win_probability": 16.3,
-    "predicted_goals": 3.31,
+    "win_probability": 8.2,
+    "predicted_goals": 2.81,
     "success": true
   },
   "game-2027-01-02-EDM-DET": {
@@ -385,8 +360,8 @@
     "success": true
   },
   "game-2027-01-02-MTL-FLA": {
-    "win_probability": 65.8,
-    "predicted_goals": 2.41,
+    "win_probability": 52.8,
+    "predicted_goals": 3.67,
     "success": true
   },
   "game-2027-01-02-NJD-LAK": {
@@ -395,8 +370,8 @@
     "success": true
   },
   "game-2027-01-02-STL-MIN": {
-    "win_probability": 57.1,
-    "predicted_goals": 3.63,
+    "win_probability": 53.5,
+    "predicted_goals": 3.17,
     "success": true
   },
   "game-2027-01-02-NYI-SEA": {
@@ -405,33 +380,33 @@
     "success": true
   },
   "game-2027-01-02-OTT-WSH": {
-    "win_probability": 80.9,
-    "predicted_goals": 3.95,
+    "win_probability": 88.1,
+    "predicted_goals": 4.1,
     "success": true
   },
   "game-2027-01-02-TOR-SJS": {
-    "win_probability": 70.4,
-    "predicted_goals": 3.45,
+    "win_probability": 81.9,
+    "predicted_goals": 3.6,
     "success": true
   },
   "game-2027-01-02-VAN-UTA": {
-    "win_probability": 54.3,
-    "predicted_goals": 2.62,
+    "win_probability": 27.5,
+    "predicted_goals": 1.94,
     "success": true
   },
   "game-2027-01-03-PHI-ANA": {
-    "win_probability": 88.9,
-    "predicted_goals": 4.15,
+    "win_probability": 79.2,
+    "predicted_goals": 4.06,
     "success": true
   },
   "game-2027-01-03-CBJ-NYR": {
-    "win_probability": 73.4,
-    "predicted_goals": 3.64,
+    "win_probability": 69.4,
+    "predicted_goals": 3.27,
     "success": true
   },
   "game-2027-01-03-CGY-STL": {
-    "win_probability": 87.8,
-    "predicted_goals": 2.93,
+    "win_probability": 42.1,
+    "predicted_goals": 2.65,
     "success": true
   },
   "game-2027-01-03-EDM-PIT": {
@@ -440,8 +415,8 @@
     "success": true
   },
   "game-2027-01-03-VAN-SEA": {
-    "win_probability": 25.8,
-    "predicted_goals": 2.92,
+    "win_probability": 32.9,
+    "predicted_goals": 2.59,
     "success": true
   },
   "game-2027-01-04-WPG-BUF": {
@@ -450,12 +425,12 @@
     "success": true
   },
   "game-2027-01-04-CHI-MTL": {
-    "win_probability": 75.9,
+    "win_probability": 76.4,
     "predicted_goals": 3.44,
     "success": true
   },
   "game-2027-01-04-VEG-COL": {
-    "win_probability": 91.2,
+    "win_probability": 91.3,
     "predicted_goals": 4.01,
     "success": true
   },
@@ -465,18 +440,18 @@
     "success": true
   },
   "game-2027-01-04-PHI-LAK": {
-    "win_probability": 94.6,
-    "predicted_goals": 3.64,
+    "win_probability": 81.6,
+    "predicted_goals": 3.76,
     "success": true
   },
   "game-2027-01-04-NJD-SJS": {
-    "win_probability": 72.3,
-    "predicted_goals": 4.4,
+    "win_probability": 71.5,
+    "predicted_goals": 4.32,
     "success": true
   },
   "game-2027-01-04-TOR-WSH": {
-    "win_probability": 74.4,
-    "predicted_goals": 3.25,
+    "win_probability": 86.4,
+    "predicted_goals": 3.23,
     "success": true
   },
   "game-2027-01-05-MIN-ANA": {
@@ -486,22 +461,22 @@
   },
   "game-2027-01-05-BUF-BOS": {
     "win_probability": 20.3,
-    "predicted_goals": 3.22,
+    "predicted_goals": 2.94,
     "success": true
   },
   "game-2027-01-05-STL-CAR": {
-    "win_probability": 73,
-    "predicted_goals": 4.04,
+    "win_probability": 63.7,
+    "predicted_goals": 4.18,
     "success": true
   },
   "game-2027-01-05-NYR-CBJ": {
-    "win_probability": 46.1,
-    "predicted_goals": 2.99,
+    "win_probability": 29.7,
+    "predicted_goals": 2.7,
     "success": true
   },
   "game-2027-01-05-FLA-CGY": {
-    "win_probability": 56.5,
-    "predicted_goals": 3.61,
+    "win_probability": 51.9,
+    "predicted_goals": 3.25,
     "success": true
   },
   "game-2027-01-05-EDM-NSH": {
@@ -510,13 +485,13 @@
     "success": true
   },
   "game-2027-01-05-NYI-VAN": {
-    "win_probability": 43.5,
-    "predicted_goals": 2.22,
+    "win_probability": 84.4,
+    "predicted_goals": 2.47,
     "success": true
   },
   "game-2027-01-05-OTT-UTA": {
-    "win_probability": 51.5,
-    "predicted_goals": 2.76,
+    "win_probability": 42.7,
+    "predicted_goals": 2.04,
     "success": true
   },
   "game-2027-01-05-TBL-SEA": {
@@ -525,7 +500,7 @@
     "success": true
   },
   "game-2027-01-06-BOS-MTL": {
-    "win_probability": 47.7,
+    "win_probability": 49.8,
     "predicted_goals": 2.86,
     "success": true
   },
@@ -535,23 +510,23 @@
     "success": true
   },
   "game-2027-01-06-DAL-SJS": {
-    "win_probability": 60.2,
-    "predicted_goals": 3.72,
+    "win_probability": 59.2,
+    "predicted_goals": 3.76,
     "success": true
   },
   "game-2027-01-06-WSH-LAK": {
-    "win_probability": 59.3,
-    "predicted_goals": 3.2,
+    "win_probability": 76.3,
+    "predicted_goals": 3.35,
     "success": true
   },
   "game-2027-01-07-PIT-CAR": {
-    "win_probability": 68.9,
-    "predicted_goals": 3.23,
+    "win_probability": 52.9,
+    "predicted_goals": 3.28,
     "success": true
   },
   "game-2027-01-07-CBJ-NJD": {
-    "win_probability": 81.3,
-    "predicted_goals": 4.37,
+    "win_probability": 83.8,
+    "predicted_goals": 4.34,
     "success": true
   },
   "game-2027-01-07-NYI-CGY": {
@@ -565,18 +540,18 @@
     "success": true
   },
   "game-2027-01-07-UTA-DET": {
-    "win_probability": 93.7,
-    "predicted_goals": 3.24,
+    "win_probability": 89.5,
+    "predicted_goals": 3.6,
     "success": true
   },
   "game-2027-01-07-FLA-EDM": {
-    "win_probability": 80,
-    "predicted_goals": 3.24,
+    "win_probability": 43.2,
+    "predicted_goals": 3.26,
     "success": true
   },
   "game-2027-01-07-MIN-VEG": {
-    "win_probability": 40.1,
-    "predicted_goals": 3.24,
+    "win_probability": 29.2,
+    "predicted_goals": 2.68,
     "success": true
   },
   "game-2027-01-07-NSH-WPG": {
@@ -585,13 +560,13 @@
     "success": true
   },
   "game-2027-01-07-TOR-PHI": {
-    "win_probability": 33.2,
-    "predicted_goals": 2.54,
+    "win_probability": 82.1,
+    "predicted_goals": 3.05,
     "success": true
   },
   "game-2027-01-07-TBL-VAN": {
-    "win_probability": 38.2,
-    "predicted_goals": 2.34,
+    "win_probability": 85.5,
+    "predicted_goals": 2.54,
     "success": true
   },
   "game-2027-01-08-DAL-ANA": {
@@ -600,8 +575,8 @@
     "success": true
   },
   "game-2027-01-08-BUF-CBJ": {
-    "win_probability": 67.8,
-    "predicted_goals": 3.09,
+    "win_probability": 68.3,
+    "predicted_goals": 2.55,
     "success": true
   },
   "game-2027-01-08-SEA-COL": {
@@ -610,13 +585,13 @@
     "success": true
   },
   "game-2027-01-08-OTT-STL": {
-    "win_probability": 88,
-    "predicted_goals": 2.93,
+    "win_probability": 18.9,
+    "predicted_goals": 3.39,
     "success": true
   },
   "game-2027-01-08-WSH-SJS": {
-    "win_probability": 81.8,
-    "predicted_goals": 4.62,
+    "win_probability": 87.5,
+    "predicted_goals": 4.6,
     "success": true
   },
   "game-2027-01-09-BOS-DET": {
@@ -625,8 +600,8 @@
     "success": true
   },
   "game-2027-01-09-CAR-BUF": {
-    "win_probability": 38.1,
-    "predicted_goals": 2.27,
+    "win_probability": 32.5,
+    "predicted_goals": 2.29,
     "success": true
   },
   "game-2027-01-09-TBL-CGY": {
@@ -640,7 +615,7 @@
     "success": true
   },
   "game-2027-01-09-DAL-LAK": {
-    "win_probability": 30.2,
+    "win_probability": 28.8,
     "predicted_goals": 2.73,
     "success": true
   },
@@ -650,8 +625,8 @@
     "success": true
   },
   "game-2027-01-09-FLA-VAN": {
-    "win_probability": 36.4,
-    "predicted_goals": 2.72,
+    "win_probability": 61.8,
+    "predicted_goals": 2.55,
     "success": true
   },
   "game-2027-01-09-NSH-MIN": {
@@ -660,38 +635,38 @@
     "success": true
   },
   "game-2027-01-09-PIT-MTL": {
-    "win_probability": 58.8,
+    "win_probability": 58.5,
     "predicted_goals": 3.41,
     "success": true
   },
   "game-2027-01-09-NYR-SJS": {
     "win_probability": 74.5,
-    "predicted_goals": 3.37,
+    "predicted_goals": 3.4,
     "success": true
   },
   "game-2027-01-09-PHI-TOR": {
-    "win_probability": 47.7,
-    "predicted_goals": 2.78,
+    "win_probability": 59.5,
+    "predicted_goals": 3.03,
     "success": true
   },
   "game-2027-01-09-SEA-VEG": {
-    "win_probability": 44.8,
-    "predicted_goals": 3.17,
+    "win_probability": 54.9,
+    "predicted_goals": 2.86,
     "success": true
   },
   "game-2027-01-09-UTA-WPG": {
-    "win_probability": 56,
-    "predicted_goals": 2.48,
+    "win_probability": 46.1,
+    "predicted_goals": 2.29,
     "success": true
   },
   "game-2027-01-10-WSH-ANA": {
-    "win_probability": 70.5,
-    "predicted_goals": 4.15,
+    "win_probability": 79.6,
+    "predicted_goals": 4.2,
     "success": true
   },
   "game-2027-01-10-CHI-PHI": {
-    "win_probability": 63,
-    "predicted_goals": 2.78,
+    "win_probability": 93.5,
+    "predicted_goals": 3.14,
     "success": true
   },
   "game-2027-01-10-NSH-COL": {
@@ -705,13 +680,13 @@
     "success": true
   },
   "game-2027-01-11-NYR-LAK": {
-    "win_probability": 71.6,
+    "win_probability": 70.2,
     "predicted_goals": 3.48,
     "success": true
   },
   "game-2027-01-11-WPG-TOR": {
-    "win_probability": 45,
-    "predicted_goals": 3.23,
+    "win_probability": 80.9,
+    "predicted_goals": 3.38,
     "success": true
   },
   "game-2027-01-12-NYR-ANA": {
@@ -720,8 +695,8 @@
     "success": true
   },
   "game-2027-01-12-CAR-BOS": {
-    "win_probability": 13.1,
-    "predicted_goals": 3.2,
+    "win_probability": 11.1,
+    "predicted_goals": 2.75,
     "success": true
   },
   "game-2027-01-12-NJD-BUF": {
@@ -730,13 +705,13 @@
     "success": true
   },
   "game-2027-01-12-CBJ-CGY": {
-    "win_probability": 42.3,
-    "predicted_goals": 3.67,
+    "win_probability": 43.6,
+    "predicted_goals": 3.5,
     "success": true
   },
   "game-2027-01-12-UTA-CHI": {
-    "win_probability": 56.3,
-    "predicted_goals": 2.4,
+    "win_probability": 61.3,
+    "predicted_goals": 2.19,
     "success": true
   },
   "game-2027-01-12-COL-PIT": {
@@ -750,23 +725,23 @@
     "success": true
   },
   "game-2027-01-12-FLA-SEA": {
-    "win_probability": 4.9,
-    "predicted_goals": 3.04,
+    "win_probability": 12.8,
+    "predicted_goals": 3.13,
     "success": true
   },
   "game-2027-01-12-PHI-NSH": {
-    "win_probability": 47.2,
-    "predicted_goals": 3.55,
+    "win_probability": 41.3,
+    "predicted_goals": 3.47,
     "success": true
   },
   "game-2027-01-12-VEG-WSH": {
-    "win_probability": 77,
-    "predicted_goals": 3.65,
+    "win_probability": 90,
+    "predicted_goals": 3.7,
     "success": true
   },
   "game-2027-01-13-DET-UTA": {
-    "win_probability": 34.6,
-    "predicted_goals": 2.55,
+    "win_probability": 20.8,
+    "predicted_goals": 1.79,
     "success": true
   },
   "game-2027-01-13-SJS-EDM": {
@@ -775,8 +750,8 @@
     "success": true
   },
   "game-2027-01-13-STL-LAK": {
-    "win_probability": 79.9,
-    "predicted_goals": 4,
+    "win_probability": 70.7,
+    "predicted_goals": 3.47,
     "success": true
   },
   "game-2027-01-13-NJD-MTL": {
@@ -790,13 +765,13 @@
     "success": true
   },
   "game-2027-01-14-STL-ANA": {
-    "win_probability": 81.7,
-    "predicted_goals": 3.78,
+    "win_probability": 84.9,
+    "predicted_goals": 3.17,
     "success": true
   },
   "game-2027-01-14-DAL-BOS": {
-    "win_probability": 32.4,
-    "predicted_goals": 3.4,
+    "win_probability": 22.6,
+    "predicted_goals": 3.06,
     "success": true
   },
   "game-2027-01-14-COL-BUF": {
@@ -805,8 +780,8 @@
     "success": true
   },
   "game-2027-01-14-CAR-WSH": {
-    "win_probability": 44.5,
-    "predicted_goals": 3.6,
+    "win_probability": 52.4,
+    "predicted_goals": 3.41,
     "success": true
   },
   "game-2027-01-14-SJS-CGY": {
@@ -815,13 +790,13 @@
     "success": true
   },
   "game-2027-01-14-CHI-TOR": {
-    "win_probability": 70.6,
-    "predicted_goals": 3.12,
+    "win_probability": 81.7,
+    "predicted_goals": 3.08,
     "success": true
   },
   "game-2027-01-14-FLA-MIN": {
-    "win_probability": 82,
-    "predicted_goals": 3.28,
+    "win_probability": 42.8,
+    "predicted_goals": 2.79,
     "success": true
   },
   "game-2027-01-14-MTL-NSH": {
@@ -830,28 +805,28 @@
     "success": true
   },
   "game-2027-01-14-WPG-OTT": {
-    "win_probability": 41.7,
-    "predicted_goals": 1.9,
+    "win_probability": 55.5,
+    "predicted_goals": 1.93,
     "success": true
   },
   "game-2027-01-14-SEA-VAN": {
-    "win_probability": 43.8,
-    "predicted_goals": 2.43,
+    "win_probability": 69.2,
+    "predicted_goals": 2.81,
     "success": true
   },
   "game-2027-01-14-VEG-TBL": {
-    "win_probability": 35.7,
-    "predicted_goals": 3.18,
+    "win_probability": 18.7,
+    "predicted_goals": 2.85,
     "success": true
   },
   "game-2027-01-15-PHI-CAR": {
-    "win_probability": 82.9,
-    "predicted_goals": 4,
+    "win_probability": 53,
+    "predicted_goals": 3.69,
     "success": true
   },
   "game-2027-01-15-CBJ-EDM": {
-    "win_probability": 83.8,
-    "predicted_goals": 3.22,
+    "win_probability": 85.2,
+    "predicted_goals": 3.19,
     "success": true
   },
   "game-2027-01-15-DAL-NYI": {
@@ -860,8 +835,8 @@
     "success": true
   },
   "game-2027-01-15-LAK-UTA": {
-    "win_probability": 45.1,
-    "predicted_goals": 2.36,
+    "win_probability": 25.4,
+    "predicted_goals": 2.15,
     "success": true
   },
   "game-2027-01-16-ANA-WPG": {
@@ -880,13 +855,13 @@
     "success": true
   },
   "game-2027-01-16-CBJ-VAN": {
-    "win_probability": 43.6,
-    "predicted_goals": 2.67,
+    "win_probability": 88.9,
+    "predicted_goals": 2.57,
     "success": true
   },
   "game-2027-01-16-LAK-CGY": {
     "win_probability": 39.4,
-    "predicted_goals": 3.76,
+    "predicted_goals": 3.74,
     "success": true
   },
   "game-2027-01-16-DET-CHI": {
@@ -895,23 +870,23 @@
     "success": true
   },
   "game-2027-01-16-COL-WSH": {
-    "win_probability": 50.3,
-    "predicted_goals": 4.15,
+    "win_probability": 75.3,
+    "predicted_goals": 4.17,
     "success": true
   },
   "game-2027-01-16-VEG-FLA": {
-    "win_probability": 49.8,
-    "predicted_goals": 2.34,
+    "win_probability": 34.2,
+    "predicted_goals": 3.37,
     "success": true
   },
   "game-2027-01-16-MIN-STL": {
-    "win_probability": 71.1,
-    "predicted_goals": 3.21,
+    "win_probability": 26.4,
+    "predicted_goals": 3.13,
     "success": true
   },
   "game-2027-01-16-MTL-PHI": {
-    "win_probability": 32.6,
-    "predicted_goals": 2.23,
+    "win_probability": 68,
+    "predicted_goals": 3.13,
     "success": true
   },
   "game-2027-01-16-NYI-NJD": {
@@ -925,8 +900,8 @@
     "success": true
   },
   "game-2027-01-16-PIT-TOR": {
-    "win_probability": 38.1,
-    "predicted_goals": 2.63,
+    "win_probability": 61.5,
+    "predicted_goals": 2.83,
     "success": true
   },
   "game-2027-01-16-SJS-SEA": {
@@ -935,8 +910,8 @@
     "success": true
   },
   "game-2027-01-17-VEG-CAR": {
-    "win_probability": 56.8,
-    "predicted_goals": 3.5,
+    "win_probability": 59.7,
+    "predicted_goals": 3.29,
     "success": true
   },
   "game-2027-01-17-DAL-NYR": {
@@ -956,7 +931,7 @@
   },
   "game-2027-01-18-TBL-BOS": {
     "win_probability": 25.3,
-    "predicted_goals": 2.88,
+    "predicted_goals": 2.62,
     "success": true
   },
   "game-2027-01-18-MTL-BUF": {
@@ -965,8 +940,8 @@
     "success": true
   },
   "game-2027-01-18-CBJ-SEA": {
-    "win_probability": 13.5,
-    "predicted_goals": 2.92,
+    "win_probability": 13.4,
+    "predicted_goals": 2.9,
     "success": true
   },
   "game-2027-01-18-CGY-CHI": {
@@ -975,13 +950,13 @@
     "success": true
   },
   "game-2027-01-18-VAN-COL": {
-    "win_probability": 91.4,
-    "predicted_goals": 3.22,
+    "win_probability": 87.2,
+    "predicted_goals": 3.12,
     "success": true
   },
   "game-2027-01-18-OTT-FLA": {
-    "win_probability": 70.4,
-    "predicted_goals": 2.53,
+    "win_probability": 61.7,
+    "predicted_goals": 3.95,
     "success": true
   },
   "game-2027-01-18-NSH-NYI": {
@@ -990,18 +965,18 @@
     "success": true
   },
   "game-2027-01-18-WSH-PIT": {
-    "win_probability": 28.2,
-    "predicted_goals": 2.15,
+    "win_probability": 42.4,
+    "predicted_goals": 2.1,
     "success": true
   },
   "game-2027-01-18-UTA-SJS": {
-    "win_probability": 91.6,
-    "predicted_goals": 3.75,
+    "win_probability": 89.7,
+    "predicted_goals": 3.69,
     "success": true
   },
   "game-2027-01-18-STL-TOR": {
-    "win_probability": 48.8,
-    "predicted_goals": 2.87,
+    "win_probability": 60.4,
+    "predicted_goals": 2.43,
     "success": true
   },
   "game-2027-01-19-ANA-DET": {
@@ -1015,7 +990,7 @@
     "success": true
   },
   "game-2027-01-19-SEA-LAK": {
-    "win_probability": 74.3,
+    "win_probability": 73,
     "predicted_goals": 3.28,
     "success": true
   },
@@ -1025,13 +1000,13 @@
     "success": true
   },
   "game-2027-01-19-MTL-WSH": {
-    "win_probability": 81,
-    "predicted_goals": 3.51,
+    "win_probability": 91.5,
+    "predicted_goals": 3.34,
     "success": true
   },
   "game-2027-01-19-PHI-NYR": {
-    "win_probability": 52.2,
-    "predicted_goals": 3.67,
+    "win_probability": 25.2,
+    "predicted_goals": 3.56,
     "success": true
   },
   "game-2027-01-20-BOS-COL": {
@@ -1050,18 +1025,18 @@
     "success": true
   },
   "game-2027-01-20-EDM-VEG": {
-    "win_probability": 35.1,
-    "predicted_goals": 3.52,
+    "win_probability": 33.3,
+    "predicted_goals": 3.12,
     "success": true
   },
   "game-2027-01-20-VAN-NSH": {
-    "win_probability": 50.6,
-    "predicted_goals": 3.61,
+    "win_probability": 46.3,
+    "predicted_goals": 3.34,
     "success": true
   },
   "game-2027-01-20-TOR-OTT": {
-    "win_probability": 34.4,
-    "predicted_goals": 2.22,
+    "win_probability": 43.5,
+    "predicted_goals": 2.15,
     "success": true
   },
   "game-2027-01-21-ANA-PIT": {
@@ -1075,13 +1050,13 @@
     "success": true
   },
   "game-2027-01-21-CAR-FLA": {
-    "win_probability": 43.8,
-    "predicted_goals": 1.99,
+    "win_probability": 28.9,
+    "predicted_goals": 3.2,
     "success": true
   },
   "game-2027-01-21-CGY-CBJ": {
-    "win_probability": 49.1,
-    "predicted_goals": 2.42,
+    "win_probability": 50.3,
+    "predicted_goals": 2.55,
     "success": true
   },
   "game-2027-01-21-DET-MIN": {
@@ -1095,8 +1070,8 @@
     "success": true
   },
   "game-2027-01-21-STL-MTL": {
-    "win_probability": 80,
-    "predicted_goals": 3.28,
+    "win_probability": 77.4,
+    "predicted_goals": 3.2,
     "success": true
   },
   "game-2027-01-21-TBL-NJD": {
@@ -1105,8 +1080,8 @@
     "success": true
   },
   "game-2027-01-21-NSH-PHI": {
-    "win_probability": 12.7,
-    "predicted_goals": 2.48,
+    "win_probability": 37,
+    "predicted_goals": 3.04,
     "success": true
   },
   "game-2027-01-21-NYR-WPG": {
@@ -1115,13 +1090,13 @@
     "success": true
   },
   "game-2027-01-22-BOS-VEG": {
-    "win_probability": 48.7,
-    "predicted_goals": 3.13,
+    "win_probability": 62.4,
+    "predicted_goals": 2.81,
     "success": true
   },
   "game-2027-01-22-VAN-CHI": {
-    "win_probability": 59.9,
-    "predicted_goals": 2.73,
+    "win_probability": 44.6,
+    "predicted_goals": 2.58,
     "success": true
   },
   "game-2027-01-22-COL-DAL": {
@@ -1130,27 +1105,27 @@
     "success": true
   },
   "game-2027-01-22-NYI-WSH": {
-    "win_probability": 77.9,
-    "predicted_goals": 3.57,
+    "win_probability": 85.5,
+    "predicted_goals": 3.68,
     "success": true
   },
   "game-2027-01-23-ANA-CAR": {
-    "win_probability": 76.2,
-    "predicted_goals": 4.25,
+    "win_probability": 73.6,
+    "predicted_goals": 4.56,
     "success": true
   },
   "game-2027-01-23-BOS-UTA": {
-    "win_probability": 34.7,
-    "predicted_goals": 2.28,
+    "win_probability": 15.4,
+    "predicted_goals": 1.58,
     "success": true
   },
   "game-2027-01-23-CBJ-OTT": {
-    "win_probability": 49.9,
-    "predicted_goals": 1.69,
+    "win_probability": 66,
+    "predicted_goals": 1.64,
     "success": true
   },
   "game-2027-01-23-CGY-MTL": {
-    "win_probability": 48.2,
+    "win_probability": 48.9,
     "predicted_goals": 3.21,
     "success": true
   },
@@ -1160,8 +1135,8 @@
     "success": true
   },
   "game-2027-01-23-EDM-SJS": {
-    "win_probability": 84.2,
-    "predicted_goals": 4.33,
+    "win_probability": 83.7,
+    "predicted_goals": 4.37,
     "success": true
   },
   "game-2027-01-23-LAK-NSH": {
@@ -1175,8 +1150,8 @@
     "success": true
   },
   "game-2027-01-23-NJD-PHI": {
-    "win_probability": 22.7,
-    "predicted_goals": 2.16,
+    "win_probability": 53.8,
+    "predicted_goals": 2.61,
     "success": true
   },
   "game-2027-01-23-SEA-NYI": {
@@ -1185,18 +1160,18 @@
     "success": true
   },
   "game-2027-01-23-VAN-PIT": {
-    "win_probability": 76.3,
-    "predicted_goals": 2.64,
+    "win_probability": 70.5,
+    "predicted_goals": 2.4,
     "success": true
   },
   "game-2027-01-23-TOR-STL": {
-    "win_probability": 70.2,
-    "predicted_goals": 2.72,
+    "win_probability": 31.6,
+    "predicted_goals": 3.55,
     "success": true
   },
   "game-2027-01-24-ANA-CBJ": {
-    "win_probability": 70.1,
-    "predicted_goals": 3.3,
+    "win_probability": 64.7,
+    "predicted_goals": 2.77,
     "success": true
   },
   "game-2027-01-24-BUF-WPG": {
@@ -1205,8 +1180,8 @@
     "success": true
   },
   "game-2027-01-24-VEG-CHI": {
-    "win_probability": 16.5,
-    "predicted_goals": 2.43,
+    "win_probability": 22.7,
+    "predicted_goals": 2.62,
     "success": true
   },
   "game-2027-01-24-DAL-COL": {
@@ -1215,18 +1190,18 @@
     "success": true
   },
   "game-2027-01-24-LAK-FLA": {
-    "win_probability": 71.1,
-    "predicted_goals": 2.43,
+    "win_probability": 56.7,
+    "predicted_goals": 3.84,
     "success": true
   },
   "game-2027-01-24-WSH-NJD": {
-    "win_probability": 53.9,
+    "win_probability": 50.1,
     "predicted_goals": 4.14,
     "success": true
   },
   "game-2027-01-25-CAR-OTT": {
-    "win_probability": 11.1,
-    "predicted_goals": 2.21,
+    "win_probability": 10.8,
+    "predicted_goals": 1.99,
     "success": true
   },
   "game-2027-01-25-PIT-DET": {
@@ -1235,8 +1210,8 @@
     "success": true
   },
   "game-2027-01-25-MIN-UTA": {
-    "win_probability": 37.6,
-    "predicted_goals": 2.22,
+    "win_probability": 27.6,
+    "predicted_goals": 2.16,
     "success": true
   },
   "game-2027-01-25-SEA-NYR": {
@@ -1250,23 +1225,23 @@
     "success": true
   },
   "game-2027-01-26-CBJ-BOS": {
-    "win_probability": 27.3,
-    "predicted_goals": 3.4,
+    "win_probability": 22.8,
+    "predicted_goals": 3.11,
     "success": true
   },
   "game-2027-01-26-CAR-MTL": {
-    "win_probability": 18.4,
-    "predicted_goals": 3.1,
+    "win_probability": 15.1,
+    "predicted_goals": 2.98,
     "success": true
   },
   "game-2027-01-26-CGY-TOR": {
-    "win_probability": 51.3,
-    "predicted_goals": 2.84,
+    "win_probability": 75.4,
+    "predicted_goals": 2.83,
     "success": true
   },
   "game-2027-01-26-CHI-STL": {
-    "win_probability": 93.5,
-    "predicted_goals": 3.38,
+    "win_probability": 53.8,
+    "predicted_goals": 3.22,
     "success": true
   },
   "game-2027-01-26-EDM-COL": {
@@ -1275,8 +1250,8 @@
     "success": true
   },
   "game-2027-01-26-FLA-PHI": {
-    "win_probability": 41.1,
-    "predicted_goals": 2.26,
+    "win_probability": 40.1,
+    "predicted_goals": 3.02,
     "success": true
   },
   "game-2027-01-26-LAK-TBL": {
@@ -1285,8 +1260,8 @@
     "success": true
   },
   "game-2027-01-26-VAN-MIN": {
-    "win_probability": 74.3,
-    "predicted_goals": 2.02,
+    "win_probability": 57.3,
+    "predicted_goals": 2.25,
     "success": true
   },
   "game-2027-01-26-SEA-NJD": {
@@ -1295,8 +1270,8 @@
     "success": true
   },
   "game-2027-01-26-VEG-NSH": {
-    "win_probability": 31.2,
-    "predicted_goals": 2.98,
+    "win_probability": 60.2,
+    "predicted_goals": 2.92,
     "success": true
   },
   "game-2027-01-26-NYI-PIT": {
@@ -1305,18 +1280,18 @@
     "success": true
   },
   "game-2027-01-27-BUF-UTA": {
-    "win_probability": 38.8,
-    "predicted_goals": 1.75,
+    "win_probability": 39.8,
+    "predicted_goals": 1.72,
     "success": true
   },
   "game-2027-01-27-TOR-DET": {
-    "win_probability": 79.9,
-    "predicted_goals": 3.2,
+    "win_probability": 85.6,
+    "predicted_goals": 3.3,
     "success": true
   },
   "game-2027-01-27-FLA-NYR": {
-    "win_probability": 59,
-    "predicted_goals": 3.6,
+    "win_probability": 53.3,
+    "predicted_goals": 3.41,
     "success": true
   },
   "game-2027-01-28-CHI-ANA": {
@@ -1325,23 +1300,23 @@
     "success": true
   },
   "game-2027-01-28-BOS-OTT": {
-    "win_probability": 38.5,
+    "win_probability": 54.7,
     "predicted_goals": 2.11,
     "success": true
   },
   "game-2027-01-28-BUF-VEG": {
-    "win_probability": 62.1,
-    "predicted_goals": 3.12,
+    "win_probability": 49.6,
+    "predicted_goals": 2.44,
     "success": true
   },
   "game-2027-01-28-NYI-CAR": {
-    "win_probability": 56.2,
-    "predicted_goals": 3.79,
+    "win_probability": 40.9,
+    "predicted_goals": 3.05,
     "success": true
   },
   "game-2027-01-28-WPG-CBJ": {
-    "win_probability": 76.3,
-    "predicted_goals": 3.18,
+    "win_probability": 79.3,
+    "predicted_goals": 2.94,
     "success": true
   },
   "game-2027-01-28-MTL-CGY": {
@@ -1350,13 +1325,13 @@
     "success": true
   },
   "game-2027-01-28-COL-STL": {
-    "win_probability": 17.5,
-    "predicted_goals": 2.74,
+    "win_probability": 4.9,
+    "predicted_goals": 2.89,
     "success": true
   },
   "game-2027-01-28-VAN-DAL": {
-    "win_probability": 84.2,
-    "predicted_goals": 3.9,
+    "win_probability": 77.4,
+    "predicted_goals": 4.03,
     "success": true
   },
   "game-2027-01-28-NJD-EDM": {
@@ -1365,8 +1340,8 @@
     "success": true
   },
   "game-2027-01-28-LAK-PHI": {
-    "win_probability": 18.7,
-    "predicted_goals": 2.21,
+    "win_probability": 65.3,
+    "predicted_goals": 3.21,
     "success": true
   },
   "game-2027-01-28-SEA-MIN": {
@@ -1375,13 +1350,13 @@
     "success": true
   },
   "game-2027-01-28-NSH-SJS": {
-    "win_probability": 68.6,
-    "predicted_goals": 3.81,
+    "win_probability": 67.8,
+    "predicted_goals": 3.84,
     "success": true
   },
   "game-2027-01-29-FLA-DET": {
-    "win_probability": 82.4,
-    "predicted_goals": 3.87,
+    "win_probability": 66.9,
+    "predicted_goals": 3.28,
     "success": true
   },
   "game-2027-01-29-NYR-PIT": {
@@ -1390,8 +1365,8 @@
     "success": true
   },
   "game-2027-01-29-WSH-UTA": {
-    "win_probability": 32,
-    "predicted_goals": 2.2,
+    "win_probability": 47.2,
+    "predicted_goals": 2.34,
     "success": true
   },
   "game-2027-01-30-NSH-ANA": {
@@ -1400,8 +1375,8 @@
     "success": true
   },
   "game-2027-01-30-TOR-BOS": {
-    "win_probability": 27.1,
-    "predicted_goals": 3.03,
+    "win_probability": 21.7,
+    "predicted_goals": 2.7,
     "success": true
   },
   "game-2027-01-30-BUF-COL": {
@@ -1410,13 +1385,13 @@
     "success": true
   },
   "game-2027-01-30-LAK-CAR": {
-    "win_probability": 49.2,
-    "predicted_goals": 4.35,
+    "win_probability": 42,
+    "predicted_goals": 4.41,
     "success": true
   },
   "game-2027-01-30-DET-CBJ": {
-    "win_probability": 47.3,
-    "predicted_goals": 2.9,
+    "win_probability": 40.2,
+    "predicted_goals": 2.86,
     "success": true
   },
   "game-2027-01-30-NJD-CGY": {
@@ -1426,7 +1401,7 @@
   },
   "game-2027-01-30-CHI-SJS": {
     "win_probability": 87.4,
-    "predicted_goals": 3.51,
+    "predicted_goals": 3.55,
     "success": true
   },
   "game-2027-01-30-DAL-MIN": {
@@ -1445,23 +1420,23 @@
     "success": true
   },
   "game-2027-01-30-NYR-OTT": {
-    "win_probability": 25.3,
+    "win_probability": 40.2,
     "predicted_goals": 2.45,
     "success": true
   },
   "game-2027-01-30-WPG-PHI": {
-    "win_probability": 57,
-    "predicted_goals": 2.29,
+    "win_probability": 93.2,
+    "predicted_goals": 3.18,
     "success": true
   },
   "game-2027-01-30-VAN-STL": {
-    "win_probability": 93.7,
-    "predicted_goals": 3.25,
+    "win_probability": 37.3,
+    "predicted_goals": 3.19,
     "success": true
   },
   "game-2027-01-30-WSH-VEG": {
-    "win_probability": 17.9,
-    "predicted_goals": 3.23,
+    "win_probability": 33,
+    "predicted_goals": 2.88,
     "success": true
   },
   "game-2027-01-31-NJD-SEA": {
@@ -1470,33 +1445,33 @@
     "success": true
   },
   "game-2027-01-31-NSH-UTA": {
-    "win_probability": 35,
-    "predicted_goals": 2.24,
+    "win_probability": 27.3,
+    "predicted_goals": 1.56,
     "success": true
   },
   "game-2027-01-31-PHI-PIT": {
-    "win_probability": 68.2,
-    "predicted_goals": 2.31,
+    "win_probability": 50.9,
+    "predicted_goals": 2.3,
     "success": true
   },
   "game-2027-02-01-VEG-CGY": {
-    "win_probability": 25.8,
-    "predicted_goals": 3.14,
+    "win_probability": 30.8,
+    "predicted_goals": 3.07,
     "success": true
   },
   "game-2027-02-01-NYI-FLA": {
-    "win_probability": 54.5,
-    "predicted_goals": 2.27,
+    "win_probability": 47.3,
+    "predicted_goals": 3.58,
     "success": true
   },
   "game-2027-02-01-MTL-VAN": {
-    "win_probability": 28.4,
-    "predicted_goals": 2.42,
+    "win_probability": 80.6,
+    "predicted_goals": 2.59,
     "success": true
   },
   "game-2027-02-02-NSH-UTA": {
-    "win_probability": 35,
-    "predicted_goals": 2.24,
+    "win_probability": 27.3,
+    "predicted_goals": 1.56,
     "success": true
   },
   "game-2027-02-02-TBL-PIT": {
@@ -1505,8 +1480,8 @@
     "success": true
   },
   "game-2027-02-02-WPG-WSH": {
-    "win_probability": 90,
-    "predicted_goals": 3.5,
+    "win_probability": 94.7,
+    "predicted_goals": 3.63,
     "success": true
   },
   "game-2027-02-03-NYI-BUF": {
@@ -1515,18 +1490,18 @@
     "success": true
   },
   "game-2027-02-03-UTA-CGY": {
-    "win_probability": 74.3,
-    "predicted_goals": 3.47,
+    "win_probability": 60,
+    "predicted_goals": 3.28,
     "success": true
   },
   "game-2027-02-03-VEG-EDM": {
-    "win_probability": 41.6,
-    "predicted_goals": 3.15,
+    "win_probability": 37.8,
+    "predicted_goals": 3.04,
     "success": true
   },
   "game-2027-02-03-WSH-FLA": {
-    "win_probability": 38.1,
-    "predicted_goals": 2.11,
+    "win_probability": 39.1,
+    "predicted_goals": 3.44,
     "success": true
   },
   "game-2027-02-03-MTL-SEA": {
@@ -1535,8 +1510,8 @@
     "success": true
   },
   "game-2027-02-03-NJD-VAN": {
-    "win_probability": 20.6,
-    "predicted_goals": 3,
+    "win_probability": 44.2,
+    "predicted_goals": 3.41,
     "success": true
   },
   "game-2027-02-03-WPG-NYR": {
@@ -1545,13 +1520,13 @@
     "success": true
   },
   "game-2027-02-03-TBL-PHI": {
-    "win_probability": 13.8,
-    "predicted_goals": 2.09,
+    "win_probability": 66,
+    "predicted_goals": 2.86,
     "success": true
   },
   "game-2027-02-08-CBJ-TOR": {
-    "win_probability": 56.8,
-    "predicted_goals": 3.37,
+    "win_probability": 73.2,
+    "predicted_goals": 2.68,
     "success": true
   },
   "game-2027-02-08-LAK-DAL": {
@@ -1565,28 +1540,28 @@
     "success": true
   },
   "game-2027-02-09-COL-CAR": {
-    "win_probability": 44.2,
-    "predicted_goals": 3.78,
+    "win_probability": 33.8,
+    "predicted_goals": 3.83,
     "success": true
   },
   "game-2027-02-09-CBJ-OTT": {
-    "win_probability": 49.9,
-    "predicted_goals": 1.69,
+    "win_probability": 66,
+    "predicted_goals": 1.64,
     "success": true
   },
   "game-2027-02-09-LAK-STL": {
-    "win_probability": 76.9,
-    "predicted_goals": 3.56,
+    "win_probability": 35,
+    "predicted_goals": 2.96,
     "success": true
   },
   "game-2027-02-10-BOS-TOR": {
-    "win_probability": 41.9,
-    "predicted_goals": 2.98,
+    "win_probability": 48.8,
+    "predicted_goals": 3.19,
     "success": true
   },
   "game-2027-02-10-CHI-SJS": {
     "win_probability": 87.4,
-    "predicted_goals": 3.51,
+    "predicted_goals": 3.55,
     "success": true
   },
   "game-2027-02-11-CHI-ANA": {
@@ -1595,28 +1570,28 @@
     "success": true
   },
   "game-2027-02-11-MIN-CAR": {
-    "win_probability": 47.8,
-    "predicted_goals": 3.85,
+    "win_probability": 40.7,
+    "predicted_goals": 3.91,
     "success": true
   },
   "game-2027-02-11-OTT-CBJ": {
-    "win_probability": 62.5,
-    "predicted_goals": 3.47,
+    "win_probability": 70.9,
+    "predicted_goals": 3.14,
     "success": true
   },
   "game-2027-02-11-DET-LAK": {
-    "win_probability": 60.2,
+    "win_probability": 58.6,
     "predicted_goals": 3.11,
     "success": true
   },
   "game-2027-02-12-CGY-UTA": {
-    "win_probability": 30.9,
-    "predicted_goals": 2.1,
+    "win_probability": 23.4,
+    "predicted_goals": 1.69,
     "success": true
   },
   "game-2027-02-12-COL-FLA": {
-    "win_probability": 36.9,
-    "predicted_goals": 2.45,
+    "win_probability": 30.9,
+    "predicted_goals": 3.61,
     "success": true
   },
   "game-2027-02-12-DAL-TBL": {
@@ -1625,8 +1600,8 @@
     "success": true
   },
   "game-2027-02-12-STL-EDM": {
-    "win_probability": 66.3,
-    "predicted_goals": 3.48,
+    "win_probability": 69.6,
+    "predicted_goals": 3.42,
     "success": true
   },
   "game-2027-02-12-NYI-NYR": {
@@ -1640,22 +1615,22 @@
     "success": true
   },
   "game-2027-02-13-CBJ-BOS": {
-    "win_probability": 27.3,
-    "predicted_goals": 3.4,
+    "win_probability": 22.8,
+    "predicted_goals": 3.11,
     "success": true
   },
   "game-2027-02-13-BUF-CAR": {
-    "win_probability": 85,
-    "predicted_goals": 3.41,
+    "win_probability": 69.7,
+    "predicted_goals": 3.66,
     "success": true
   },
   "game-2027-02-13-CGY-VEG": {
-    "win_probability": 81.1,
-    "predicted_goals": 3.21,
+    "win_probability": 69,
+    "predicted_goals": 2.71,
     "success": true
   },
   "game-2027-02-13-CHI-LAK": {
-    "win_probability": 93.1,
+    "win_probability": 92.6,
     "predicted_goals": 3.56,
     "success": true
   },
@@ -1665,13 +1640,13 @@
     "success": true
   },
   "game-2027-02-13-DAL-FLA": {
-    "win_probability": 40.9,
-    "predicted_goals": 2.53,
+    "win_probability": 35.6,
+    "predicted_goals": 3.48,
     "success": true
   },
   "game-2027-02-13-DET-SJS": {
     "win_probability": 74.5,
-    "predicted_goals": 3.19,
+    "predicted_goals": 3.22,
     "success": true
   },
   "game-2027-02-13-PIT-EDM": {
@@ -1686,42 +1661,42 @@
   },
   "game-2027-02-13-WSH-MTL": {
     "win_probability": 60.1,
-    "predicted_goals": 3.41,
+    "predicted_goals": 3.37,
     "success": true
   },
   "game-2027-02-13-NJD-PHI": {
-    "win_probability": 22.7,
-    "predicted_goals": 2.16,
+    "win_probability": 53.8,
+    "predicted_goals": 2.61,
     "success": true
   },
   "game-2027-02-13-TOR-OTT": {
-    "win_probability": 34.4,
-    "predicted_goals": 2.22,
+    "win_probability": 43.5,
+    "predicted_goals": 2.15,
     "success": true
   },
   "game-2027-02-13-STL-SEA": {
-    "win_probability": 20.9,
-    "predicted_goals": 3.08,
+    "win_probability": 24.2,
+    "predicted_goals": 2.67,
     "success": true
   },
   "game-2027-02-13-WPG-VAN": {
-    "win_probability": 47.4,
-    "predicted_goals": 2.58,
+    "win_probability": 88.6,
+    "predicted_goals": 3.05,
     "success": true
   },
   "game-2027-02-14-NYR-MTL": {
-    "win_probability": 63.1,
+    "win_probability": 65.1,
     "predicted_goals": 3.34,
     "success": true
   },
   "game-2027-02-14-UTA-WSH": {
-    "win_probability": 87.9,
-    "predicted_goals": 3.32,
+    "win_probability": 92.2,
+    "predicted_goals": 3.31,
     "success": true
   },
   "game-2027-02-15-ANA-BOS": {
     "win_probability": 24.2,
-    "predicted_goals": 3.45,
+    "predicted_goals": 3.12,
     "success": true
   },
   "game-2027-02-15-BUF-NYR": {
@@ -1730,18 +1705,18 @@
     "success": true
   },
   "game-2027-02-15-CBJ-COL": {
-    "win_probability": 96,
-    "predicted_goals": 3.86,
+    "win_probability": 95.2,
+    "predicted_goals": 3.82,
     "success": true
   },
   "game-2027-02-15-CGY-LAK": {
-    "win_probability": 79.3,
+    "win_probability": 78.2,
     "predicted_goals": 2.9,
     "success": true
   },
   "game-2027-02-15-DET-VEG": {
-    "win_probability": 47.2,
-    "predicted_goals": 3.19,
+    "win_probability": 54.3,
+    "predicted_goals": 2.91,
     "success": true
   },
   "game-2027-02-15-OTT-MIN": {
@@ -1750,13 +1725,13 @@
     "success": true
   },
   "game-2027-02-15-UTA-NYI": {
-    "win_probability": 65.3,
-    "predicted_goals": 3.02,
+    "win_probability": 61.6,
+    "predicted_goals": 2.99,
     "success": true
   },
   "game-2027-02-15-PHI-STL": {
-    "win_probability": 83.5,
-    "predicted_goals": 2.91,
+    "win_probability": 9.6,
+    "predicted_goals": 3.33,
     "success": true
   },
   "game-2027-02-15-PIT-SEA": {
@@ -1766,17 +1741,17 @@
   },
   "game-2027-02-15-WPG-SJS": {
     "win_probability": 95.7,
-    "predicted_goals": 3.94,
+    "predicted_goals": 3.97,
     "success": true
   },
   "game-2027-02-16-ANA-WSH": {
-    "win_probability": 88.1,
-    "predicted_goals": 3.95,
+    "win_probability": 95.9,
+    "predicted_goals": 3.8,
     "success": true
   },
   "game-2027-02-16-CAR-TOR": {
-    "win_probability": 29.4,
-    "predicted_goals": 3.23,
+    "win_probability": 51.4,
+    "predicted_goals": 3.27,
     "success": true
   },
   "game-2027-02-16-MIN-DAL": {
@@ -1785,8 +1760,8 @@
     "success": true
   },
   "game-2027-02-16-FLA-TBL": {
-    "win_probability": 65.7,
-    "predicted_goals": 3.27,
+    "win_probability": 34.6,
+    "predicted_goals": 2.88,
     "success": true
   },
   "game-2027-02-16-NJD-NSH": {
@@ -1795,8 +1770,8 @@
     "success": true
   },
   "game-2027-02-16-PIT-VAN": {
-    "win_probability": 40,
-    "predicted_goals": 2.22,
+    "win_probability": 87.1,
+    "predicted_goals": 2.66,
     "success": true
   },
   "game-2027-02-17-BOS-CGY": {
@@ -1805,13 +1780,13 @@
     "success": true
   },
   "game-2027-02-17-CBJ-UTA": {
-    "win_probability": 43.7,
-    "predicted_goals": 1.83,
+    "win_probability": 33.7,
+    "predicted_goals": 1.56,
     "success": true
   },
   "game-2027-02-17-STL-CHI": {
-    "win_probability": 38.6,
-    "predicted_goals": 2.61,
+    "win_probability": 28.1,
+    "predicted_goals": 2.43,
     "success": true
   },
   "game-2027-02-17-COL-EDM": {
@@ -1821,7 +1796,7 @@
   },
   "game-2027-02-17-LAK-WPG": {
     "win_probability": 52.5,
-    "predicted_goals": 3.04,
+    "predicted_goals": 3.08,
     "success": true
   },
   "game-2027-02-17-OTT-SEA": {
@@ -1835,18 +1810,18 @@
     "success": true
   },
   "game-2027-02-18-CAR-BUF": {
-    "win_probability": 38.1,
-    "predicted_goals": 2.27,
+    "win_probability": 32.5,
+    "predicted_goals": 2.29,
     "success": true
   },
   "game-2027-02-18-CBJ-VEG": {
-    "win_probability": 77.9,
-    "predicted_goals": 3.33,
+    "win_probability": 75.1,
+    "predicted_goals": 2.92,
     "success": true
   },
   "game-2027-02-18-PHI-DAL": {
-    "win_probability": 73.9,
-    "predicted_goals": 4.11,
+    "win_probability": 66.6,
+    "predicted_goals": 3.91,
     "success": true
   },
   "game-2027-02-18-MTL-DET": {
@@ -1855,8 +1830,8 @@
     "success": true
   },
   "game-2027-02-18-NJD-FLA": {
-    "win_probability": 49.3,
-    "predicted_goals": 1.78,
+    "win_probability": 41,
+    "predicted_goals": 3.33,
     "success": true
   },
   "game-2027-02-18-LAK-MIN": {
@@ -1865,8 +1840,8 @@
     "success": true
   },
   "game-2027-02-18-TOR-NSH": {
-    "win_probability": 38.5,
-    "predicted_goals": 3.07,
+    "win_probability": 40,
+    "predicted_goals": 3.03,
     "success": true
   },
   "game-2027-02-18-NYR-NYI": {
@@ -1875,8 +1850,8 @@
     "success": true
   },
   "game-2027-02-18-OTT-VAN": {
-    "win_probability": 72.9,
-    "predicted_goals": 2.65,
+    "win_probability": 90.9,
+    "predicted_goals": 2.96,
     "success": true
   },
   "game-2027-02-19-BOS-EDM": {
@@ -1885,8 +1860,8 @@
     "success": true
   },
   "game-2027-02-19-DET-CAR": {
-    "win_probability": 55.2,
-    "predicted_goals": 3.76,
+    "win_probability": 52.7,
+    "predicted_goals": 3.36,
     "success": true
   },
   "game-2027-02-19-PIT-CGY": {
@@ -1895,23 +1870,23 @@
     "success": true
   },
   "game-2027-02-19-SEA-UTA": {
-    "win_probability": 43.9,
-    "predicted_goals": 2.41,
+    "win_probability": 28,
+    "predicted_goals": 1.53,
     "success": true
   },
   "game-2027-02-19-SJS-WSH": {
-    "win_probability": 89,
-    "predicted_goals": 4.08,
+    "win_probability": 96.4,
+    "predicted_goals": 4.14,
     "success": true
   },
   "game-2027-02-19-STL-WPG": {
-    "win_probability": 56,
-    "predicted_goals": 2.86,
+    "win_probability": 57.1,
+    "predicted_goals": 2.78,
     "success": true
   },
   "game-2027-02-20-ANA-FLA": {
-    "win_probability": 78.4,
-    "predicted_goals": 2.47,
+    "win_probability": 45,
+    "predicted_goals": 3.9,
     "success": true
   },
   "game-2027-02-20-BUF-NJD": {
@@ -1920,8 +1895,8 @@
     "success": true
   },
   "game-2027-02-20-NSH-CBJ": {
-    "win_probability": 60.8,
-    "predicted_goals": 3.21,
+    "win_probability": 52.8,
+    "predicted_goals": 2.79,
     "success": true
   },
   "game-2027-02-20-MIN-CHI": {
@@ -1930,38 +1905,38 @@
     "success": true
   },
   "game-2027-02-20-COL-VAN": {
-    "win_probability": 10.1,
-    "predicted_goals": 2.39,
+    "win_probability": 34.5,
+    "predicted_goals": 2.77,
     "success": true
   },
   "game-2027-02-20-VEG-DAL": {
-    "win_probability": 72.3,
-    "predicted_goals": 3.81,
+    "win_probability": 74.1,
+    "predicted_goals": 3.57,
     "success": true
   },
   "game-2027-02-20-SEA-LAK": {
-    "win_probability": 74.3,
+    "win_probability": 73,
     "predicted_goals": 3.28,
     "success": true
   },
   "game-2027-02-20-NYI-MTL": {
-    "win_probability": 39.2,
+    "win_probability": 38.9,
     "predicted_goals": 3.3,
     "success": true
   },
   "game-2027-02-20-NYR-PHI": {
-    "win_probability": 38,
-    "predicted_goals": 2.88,
+    "win_probability": 68.2,
+    "predicted_goals": 3.43,
     "success": true
   },
   "game-2027-02-20-TOR-TBL": {
-    "win_probability": 47.2,
-    "predicted_goals": 2.64,
+    "win_probability": 53.7,
+    "predicted_goals": 2.77,
     "success": true
   },
   "game-2027-02-21-BOS-VAN": {
-    "win_probability": 36.4,
-    "predicted_goals": 2.71,
+    "win_probability": 78.4,
+    "predicted_goals": 2.76,
     "success": true
   },
   "game-2027-02-21-BUF-DET": {
@@ -1970,8 +1945,8 @@
     "success": true
   },
   "game-2027-02-21-NYR-CAR": {
-    "win_probability": 76.1,
-    "predicted_goals": 4.02,
+    "win_probability": 67.3,
+    "predicted_goals": 3.69,
     "success": true
   },
   "game-2027-02-21-OTT-CGY": {
@@ -1985,13 +1960,13 @@
     "success": true
   },
   "game-2027-02-21-SJS-FLA": {
-    "win_probability": 55.2,
-    "predicted_goals": 2.37,
+    "win_probability": 50,
+    "predicted_goals": 3.86,
     "success": true
   },
   "game-2027-02-21-NSH-WSH": {
-    "win_probability": 66.5,
-    "predicted_goals": 3.81,
+    "win_probability": 86.5,
+    "predicted_goals": 3.88,
     "success": true
   },
   "game-2027-02-21-PIT-WPG": {
@@ -2000,8 +1975,8 @@
     "success": true
   },
   "game-2027-02-21-UTA-STL": {
-    "win_probability": 83.7,
-    "predicted_goals": 2.62,
+    "win_probability": 40.1,
+    "predicted_goals": 2.92,
     "success": true
   },
   "game-2027-02-22-BOS-SEA": {
@@ -2010,12 +1985,12 @@
     "success": true
   },
   "game-2027-02-22-NYI-CBJ": {
-    "win_probability": 58.9,
-    "predicted_goals": 2.75,
+    "win_probability": 67.2,
+    "predicted_goals": 2.77,
     "success": true
   },
   "game-2027-02-22-VEG-COL": {
-    "win_probability": 91.2,
+    "win_probability": 91.3,
     "predicted_goals": 4.01,
     "success": true
   },
@@ -2025,13 +2000,13 @@
     "success": true
   },
   "game-2027-02-22-MTL-PHI": {
-    "win_probability": 32.6,
-    "predicted_goals": 2.23,
+    "win_probability": 68,
+    "predicted_goals": 3.13,
     "success": true
   },
   "game-2027-02-23-CAR-NJD": {
-    "win_probability": 26.5,
-    "predicted_goals": 3.85,
+    "win_probability": 20.8,
+    "predicted_goals": 3.84,
     "success": true
   },
   "game-2027-02-23-NYI-CHI": {
@@ -2040,12 +2015,12 @@
     "success": true
   },
   "game-2027-02-23-VAN-DAL": {
-    "win_probability": 84.2,
-    "predicted_goals": 3.9,
+    "win_probability": 77.4,
+    "predicted_goals": 4.03,
     "success": true
   },
   "game-2027-02-23-DET-TOR": {
-    "win_probability": 40.6,
+    "win_probability": 58.2,
     "predicted_goals": 2.87,
     "success": true
   },
@@ -2060,8 +2035,8 @@
     "success": true
   },
   "game-2027-02-23-NYR-WSH": {
-    "win_probability": 77.4,
-    "predicted_goals": 3.43,
+    "win_probability": 90.8,
+    "predicted_goals": 3.87,
     "success": true
   },
   "game-2027-02-23-SJS-TBL": {
@@ -2075,33 +2050,33 @@
     "success": true
   },
   "game-2027-02-24-BUF-PHI": {
-    "win_probability": 45.6,
-    "predicted_goals": 2.23,
+    "win_probability": 84.3,
+    "predicted_goals": 2.74,
     "success": true
   },
   "game-2027-02-24-CGY-UTA": {
-    "win_probability": 30.9,
-    "predicted_goals": 2.1,
+    "win_probability": 23.4,
+    "predicted_goals": 1.69,
     "success": true
   },
   "game-2027-02-24-FLA-VEG": {
-    "win_probability": 59.1,
-    "predicted_goals": 3.52,
+    "win_probability": 24.1,
+    "predicted_goals": 2.53,
     "success": true
   },
   "game-2027-02-24-MTL-LAK": {
-    "win_probability": 85.2,
+    "win_probability": 84.4,
     "predicted_goals": 3.4,
     "success": true
   },
   "game-2027-02-25-WSH-BOS": {
-    "win_probability": 21.8,
-    "predicted_goals": 3.75,
+    "win_probability": 20.2,
+    "predicted_goals": 3.48,
     "success": true
   },
   "game-2027-02-25-SJS-CAR": {
-    "win_probability": 75.8,
-    "predicted_goals": 4.14,
+    "win_probability": 73.4,
+    "predicted_goals": 4.59,
     "success": true
   },
   "game-2027-02-25-WPG-COL": {
@@ -2115,8 +2090,8 @@
     "success": true
   },
   "game-2027-02-25-DET-OTT": {
-    "win_probability": 14.4,
-    "predicted_goals": 2.31,
+    "win_probability": 19.6,
+    "predicted_goals": 2.32,
     "success": true
   },
   "game-2027-02-25-EDM-NSH": {
@@ -2125,18 +2100,18 @@
     "success": true
   },
   "game-2027-02-25-TOR-PIT": {
-    "win_probability": 64.5,
-    "predicted_goals": 2.03,
+    "win_probability": 63.9,
+    "predicted_goals": 1.93,
     "success": true
   },
   "game-2027-02-25-VAN-STL": {
-    "win_probability": 93.7,
-    "predicted_goals": 3.25,
+    "win_probability": 37.3,
+    "predicted_goals": 3.19,
     "success": true
   },
   "game-2027-02-26-ANA-VEG": {
-    "win_probability": 51.3,
-    "predicted_goals": 3.89,
+    "win_probability": 56.4,
+    "predicted_goals": 3.86,
     "success": true
   },
   "game-2027-02-26-OTT-BUF": {
@@ -2145,28 +2120,28 @@
     "success": true
   },
   "game-2027-02-26-NJD-CBJ": {
-    "win_probability": 35.9,
-    "predicted_goals": 3.25,
+    "win_probability": 30.9,
+    "predicted_goals": 2.36,
     "success": true
   },
   "game-2027-02-26-LAK-CHI": {
     "win_probability": 32.4,
-    "predicted_goals": 2.75,
+    "predicted_goals": 2.72,
     "success": true
   },
   "game-2027-02-26-FLA-UTA": {
-    "win_probability": 44.7,
-    "predicted_goals": 2.34,
+    "win_probability": 28.7,
+    "predicted_goals": 1.58,
     "success": true
   },
   "game-2027-02-26-PHI-NYI": {
-    "win_probability": 63,
-    "predicted_goals": 3.07,
+    "win_probability": 66.1,
+    "predicted_goals": 3.33,
     "success": true
   },
   "game-2027-02-26-WSH-NYR": {
-    "win_probability": 16.8,
-    "predicted_goals": 3.81,
+    "win_probability": 36.7,
+    "predicted_goals": 3.83,
     "success": true
   },
   "game-2027-02-27-MTL-ANA": {
@@ -2176,32 +2151,32 @@
   },
   "game-2027-02-27-DET-BOS": {
     "win_probability": 33,
-    "predicted_goals": 3.16,
+    "predicted_goals": 2.81,
     "success": true
   },
   "game-2027-02-27-TOR-BUF": {
-    "win_probability": 41.4,
-    "predicted_goals": 2.23,
+    "win_probability": 49.6,
+    "predicted_goals": 2.24,
     "success": true
   },
   "game-2027-02-27-TBL-CAR": {
-    "win_probability": 55.3,
-    "predicted_goals": 3.61,
+    "win_probability": 40,
+    "predicted_goals": 3.04,
     "success": true
   },
   "game-2027-02-27-NYI-CBJ": {
-    "win_probability": 58.9,
-    "predicted_goals": 2.75,
+    "win_probability": 67.2,
+    "predicted_goals": 2.77,
     "success": true
   },
   "game-2027-02-27-CGY-VAN": {
-    "win_probability": 42.3,
-    "predicted_goals": 3.16,
+    "win_probability": 89.7,
+    "predicted_goals": 3.18,
     "success": true
   },
   "game-2027-02-27-FLA-COL": {
-    "win_probability": 97.5,
-    "predicted_goals": 4.74,
+    "win_probability": 80,
+    "predicted_goals": 4.11,
     "success": true
   },
   "game-2027-02-27-EDM-DAL": {
@@ -2215,13 +2190,13 @@
     "success": true
   },
   "game-2027-02-27-MIN-STL": {
-    "win_probability": 71.1,
-    "predicted_goals": 3.21,
+    "win_probability": 26.4,
+    "predicted_goals": 3.13,
     "success": true
   },
   "game-2027-02-27-SJS-PHI": {
-    "win_probability": 22.3,
-    "predicted_goals": 2.25,
+    "win_probability": 58.2,
+    "predicted_goals": 3.17,
     "success": true
   },
   "game-2027-02-27-WPG-SEA": {
@@ -2235,8 +2210,8 @@
     "success": true
   },
   "game-2027-02-28-DAL-STL": {
-    "win_probability": 29.6,
-    "predicted_goals": 2.83,
+    "win_probability": 14.3,
+    "predicted_goals": 2.93,
     "success": true
   },
   "game-2027-02-28-NJD-MIN": {
@@ -2250,18 +2225,18 @@
     "success": true
   },
   "game-2027-02-28-UTA-TBL": {
-    "win_probability": 80.7,
-    "predicted_goals": 2.96,
+    "win_probability": 74.1,
+    "predicted_goals": 2.89,
     "success": true
   },
   "game-2027-03-01-ANA-LAK": {
-    "win_probability": 77.6,
+    "win_probability": 76.4,
     "predicted_goals": 3.96,
     "success": true
   },
   "game-2027-03-01-CAR-CBJ": {
-    "win_probability": 38.5,
-    "predicted_goals": 3.12,
+    "win_probability": 29.7,
+    "predicted_goals": 2.43,
     "success": true
   },
   "game-2027-03-01-EDM-CHI": {
@@ -2270,18 +2245,18 @@
     "success": true
   },
   "game-2027-03-01-DET-TOR": {
-    "win_probability": 40.6,
+    "win_probability": 58.2,
     "predicted_goals": 2.87,
     "success": true
   },
   "game-2027-03-01-MTL-SJS": {
     "win_probability": 83.6,
-    "predicted_goals": 4.06,
+    "predicted_goals": 4.1,
     "success": true
   },
   "game-2027-03-01-WSH-NYI": {
-    "win_probability": 74.6,
-    "predicted_goals": 3.18,
+    "win_probability": 76.1,
+    "predicted_goals": 3.22,
     "success": true
   },
   "game-2027-03-01-SEA-WPG": {
@@ -2300,8 +2275,8 @@
     "success": true
   },
   "game-2027-03-02-UTA-FLA": {
-    "win_probability": 83.4,
-    "predicted_goals": 2.08,
+    "win_probability": 56.1,
+    "predicted_goals": 3.52,
     "success": true
   },
   "game-2027-03-02-OTT-NJD": {
@@ -2310,8 +2285,8 @@
     "success": true
   },
   "game-2027-03-02-VEG-PHI": {
-    "win_probability": 13.3,
-    "predicted_goals": 2.02,
+    "win_probability": 30.8,
+    "predicted_goals": 2.87,
     "success": true
   },
   "game-2027-03-03-BOS-NYR": {
@@ -2320,13 +2295,13 @@
     "success": true
   },
   "game-2027-03-03-CAR-WSH": {
-    "win_probability": 44.5,
-    "predicted_goals": 3.6,
+    "win_probability": 52.4,
+    "predicted_goals": 3.41,
     "success": true
   },
   "game-2027-03-03-CBJ-SJS": {
-    "win_probability": 95.8,
-    "predicted_goals": 3.54,
+    "win_probability": 96.1,
+    "predicted_goals": 3.45,
     "success": true
   },
   "game-2027-03-03-EDM-CGY": {
@@ -2335,8 +2310,8 @@
     "success": true
   },
   "game-2027-03-03-CHI-VAN": {
-    "win_probability": 69.7,
-    "predicted_goals": 3.03,
+    "win_probability": 92.7,
+    "predicted_goals": 3.36,
     "success": true
   },
   "game-2027-03-03-MIN-DAL": {
@@ -2345,23 +2320,23 @@
     "success": true
   },
   "game-2027-03-03-TBL-LAK": {
-    "win_probability": 73.9,
+    "win_probability": 72.6,
     "predicted_goals": 2.33,
     "success": true
   },
   "game-2027-03-03-SEA-TOR": {
-    "win_probability": 47.4,
-    "predicted_goals": 3.09,
+    "win_probability": 43.2,
+    "predicted_goals": 2.72,
     "success": true
   },
   "game-2027-03-04-BOS-OTT": {
-    "win_probability": 38.5,
+    "win_probability": 54.7,
     "predicted_goals": 2.11,
     "success": true
   },
   "game-2027-03-04-STL-BUF": {
-    "win_probability": 65.3,
-    "predicted_goals": 2.61,
+    "win_probability": 78,
+    "predicted_goals": 2.68,
     "success": true
   },
   "game-2027-03-04-NJD-DET": {
@@ -2370,23 +2345,23 @@
     "success": true
   },
   "game-2027-03-04-PIT-FLA": {
-    "win_probability": 66.3,
-    "predicted_goals": 2.42,
+    "win_probability": 44.8,
+    "predicted_goals": 3.51,
     "success": true
   },
   "game-2027-03-04-SEA-MTL": {
-    "win_probability": 61.2,
+    "win_probability": 63.2,
     "predicted_goals": 3.22,
     "success": true
   },
   "game-2027-03-04-UTA-NSH": {
-    "win_probability": 41.4,
+    "win_probability": 47.6,
     "predicted_goals": 3.05,
     "success": true
   },
   "game-2027-03-04-VEG-NYI": {
-    "win_probability": 50.2,
-    "predicted_goals": 3.38,
+    "win_probability": 60,
+    "predicted_goals": 2.83,
     "success": true
   },
   "game-2027-03-05-TBL-ANA": {
@@ -2395,13 +2370,13 @@
     "success": true
   },
   "game-2027-03-05-TOR-CAR": {
-    "win_probability": 76.1,
-    "predicted_goals": 2.94,
+    "win_probability": 52.3,
+    "predicted_goals": 2.61,
     "success": true
   },
   "game-2027-03-05-CBJ-LAK": {
     "win_probability": 90.2,
-    "predicted_goals": 3.34,
+    "predicted_goals": 3.31,
     "success": true
   },
   "game-2027-03-05-CHI-CGY": {
@@ -2410,28 +2385,28 @@
     "success": true
   },
   "game-2027-03-05-COL-SJS": {
-    "win_probability": 49.7,
-    "predicted_goals": 3.98,
+    "win_probability": 48.8,
+    "predicted_goals": 4.02,
     "success": true
   },
   "game-2027-03-05-DAL-PHI": {
-    "win_probability": 9.3,
-    "predicted_goals": 2.67,
+    "win_probability": 26.9,
+    "predicted_goals": 2.99,
     "success": true
   },
   "game-2027-03-05-VEG-NJD": {
-    "win_probability": 68.6,
-    "predicted_goals": 4.16,
+    "win_probability": 55.3,
+    "predicted_goals": 4.22,
     "success": true
   },
   "game-2027-03-05-WSH-WPG": {
-    "win_probability": 41.6,
-    "predicted_goals": 2.33,
+    "win_probability": 40.6,
+    "predicted_goals": 2.29,
     "success": true
   },
   "game-2027-03-06-PIT-BOS": {
     "win_probability": 15.9,
-    "predicted_goals": 3.41,
+    "predicted_goals": 3.07,
     "success": true
   },
   "game-2027-03-06-NYR-BUF": {
@@ -2450,8 +2425,8 @@
     "success": true
   },
   "game-2027-03-06-TOR-FLA": {
-    "win_probability": 60.9,
-    "predicted_goals": 2.22,
+    "win_probability": 52.2,
+    "predicted_goals": 3.65,
     "success": true
   },
   "game-2027-03-06-MIN-NSH": {
@@ -2460,33 +2435,33 @@
     "success": true
   },
   "game-2027-03-06-VAN-MTL": {
-    "win_probability": 75.7,
-    "predicted_goals": 3.39,
+    "win_probability": 73.6,
+    "predicted_goals": 3.33,
     "success": true
   },
   "game-2027-03-06-SEA-OTT": {
-    "win_probability": 48.1,
-    "predicted_goals": 2.51,
+    "win_probability": 64.5,
+    "predicted_goals": 2.5,
     "success": true
   },
   "game-2027-03-06-TBL-SJS": {
     "win_probability": 86.6,
-    "predicted_goals": 3.3,
+    "predicted_goals": 3.34,
     "success": true
   },
   "game-2027-03-07-CBJ-ANA": {
-    "win_probability": 90.5,
-    "predicted_goals": 3.3,
+    "win_probability": 89.7,
+    "predicted_goals": 3.2,
     "success": true
   },
   "game-2027-03-07-BUF-OTT": {
-    "win_probability": 33.3,
-    "predicted_goals": 1.38,
+    "win_probability": 46.3,
+    "predicted_goals": 1.41,
     "success": true
   },
   "game-2027-03-07-UTA-CAR": {
-    "win_probability": 82.2,
-    "predicted_goals": 3.58,
+    "win_probability": 70.5,
+    "predicted_goals": 2.96,
     "success": true
   },
   "game-2027-03-07-CGY-WPG": {
@@ -2495,13 +2470,13 @@
     "success": true
   },
   "game-2027-03-07-COL-LAK": {
-    "win_probability": 50.9,
+    "win_probability": 49.2,
     "predicted_goals": 3.14,
     "success": true
   },
   "game-2027-03-07-WSH-MIN": {
-    "win_probability": 68.5,
-    "predicted_goals": 3.29,
+    "win_probability": 70.5,
+    "predicted_goals": 3.4,
     "success": true
   },
   "game-2027-03-07-PIT-NYI": {
@@ -2510,18 +2485,18 @@
     "success": true
   },
   "game-2027-03-07-VEG-NYR": {
-    "win_probability": 23.2,
-    "predicted_goals": 3.45,
+    "win_probability": 26.9,
+    "predicted_goals": 3.51,
     "success": true
   },
   "game-2027-03-07-STL-PHI": {
-    "win_probability": 50.4,
-    "predicted_goals": 2.68,
+    "win_probability": 83.4,
+    "predicted_goals": 3.53,
     "success": true
   },
   "game-2027-03-08-SEA-BOS": {
     "win_probability": 25.1,
-    "predicted_goals": 3,
+    "predicted_goals": 2.66,
     "success": true
   },
   "game-2027-03-08-TBL-CHI": {
@@ -2530,28 +2505,28 @@
     "success": true
   },
   "game-2027-03-08-DAL-TOR": {
-    "win_probability": 22.9,
-    "predicted_goals": 2.73,
+    "win_probability": 41.1,
+    "predicted_goals": 2.66,
     "success": true
   },
   "game-2027-03-09-VAN-BUF": {
-    "win_probability": 63,
-    "predicted_goals": 2.49,
+    "win_probability": 56.2,
+    "predicted_goals": 2.33,
     "success": true
   },
   "game-2027-03-09-CAR-MIN": {
-    "win_probability": 37.6,
-    "predicted_goals": 2.83,
+    "win_probability": 29,
+    "predicted_goals": 2.92,
     "success": true
   },
   "game-2027-03-09-CGY-WSH": {
-    "win_probability": 86.3,
-    "predicted_goals": 3.31,
+    "win_probability": 88,
+    "predicted_goals": 3.04,
     "success": true
   },
   "game-2027-03-09-PHI-COL": {
-    "win_probability": 95.8,
-    "predicted_goals": 4.55,
+    "win_probability": 89.1,
+    "predicted_goals": 4.33,
     "success": true
   },
   "game-2027-03-09-DET-WPG": {
@@ -2565,8 +2540,8 @@
     "success": true
   },
   "game-2027-03-09-NJD-FLA": {
-    "win_probability": 49.3,
-    "predicted_goals": 1.78,
+    "win_probability": 41,
+    "predicted_goals": 3.33,
     "success": true
   },
   "game-2027-03-09-MTL-NYI": {
@@ -2575,13 +2550,13 @@
     "success": true
   },
   "game-2027-03-09-NSH-STL": {
-    "win_probability": 62.6,
-    "predicted_goals": 2.82,
+    "win_probability": 24.7,
+    "predicted_goals": 3.05,
     "success": true
   },
   "game-2027-03-09-NYR-UTA": {
-    "win_probability": 28.9,
-    "predicted_goals": 2.4,
+    "win_probability": 19.5,
+    "predicted_goals": 2.15,
     "success": true
   },
   "game-2027-03-09-OTT-PIT": {
@@ -2590,8 +2565,8 @@
     "success": true
   },
   "game-2027-03-09-SJS-VEG": {
-    "win_probability": 34.9,
-    "predicted_goals": 3.76,
+    "win_probability": 51.1,
+    "predicted_goals": 3.56,
     "success": true
   },
   "game-2027-03-10-ANA-DAL": {
@@ -2600,13 +2575,13 @@
     "success": true
   },
   "game-2027-03-10-BOS-MTL": {
-    "win_probability": 47.7,
+    "win_probability": 49.8,
     "predicted_goals": 2.86,
     "success": true
   },
   "game-2027-03-10-WSH-CHI": {
-    "win_probability": 25.7,
-    "predicted_goals": 3.04,
+    "win_probability": 48.7,
+    "predicted_goals": 3.11,
     "success": true
   },
   "game-2027-03-11-BOS-PIT": {
@@ -2615,8 +2590,8 @@
     "success": true
   },
   "game-2027-03-11-VAN-CBJ": {
-    "win_probability": 46.2,
-    "predicted_goals": 2.89,
+    "win_probability": 49.5,
+    "predicted_goals": 2.64,
     "success": true
   },
   "game-2027-03-11-NYR-COL": {
@@ -2631,12 +2606,12 @@
   },
   "game-2027-03-11-LAK-SEA": {
     "win_probability": 21.4,
-    "predicted_goals": 3.17,
+    "predicted_goals": 3.14,
     "success": true
   },
   "game-2027-03-11-MIN-OTT": {
-    "win_probability": 8.9,
-    "predicted_goals": 1.91,
+    "win_probability": 11.2,
+    "predicted_goals": 1.95,
     "success": true
   },
   "game-2027-03-11-NJD-TBL": {
@@ -2645,18 +2620,18 @@
     "success": true
   },
   "game-2027-03-11-PHI-VEG": {
-    "win_probability": 70.4,
-    "predicted_goals": 3.86,
+    "win_probability": 36.1,
+    "predicted_goals": 3.19,
     "success": true
   },
   "game-2027-03-11-SJS-STL": {
-    "win_probability": 44.7,
-    "predicted_goals": 3.43,
+    "win_probability": 20.5,
+    "predicted_goals": 2.91,
     "success": true
   },
   "game-2027-03-11-TOR-WPG": {
     "win_probability": 32.1,
-    "predicted_goals": 2.49,
+    "predicted_goals": 2.39,
     "success": true
   },
   "game-2027-03-12-BUF-DET": {
@@ -2665,33 +2640,33 @@
     "success": true
   },
   "game-2027-03-12-CGY-CAR": {
-    "win_probability": 62.2,
-    "predicted_goals": 3.1,
+    "win_probability": 57.7,
+    "predicted_goals": 2.96,
     "success": true
   },
   "game-2027-03-12-NYI-FLA": {
-    "win_probability": 54.5,
-    "predicted_goals": 2.27,
+    "win_probability": 47.3,
+    "predicted_goals": 3.58,
     "success": true
   },
   "game-2027-03-13-ANA-STL": {
-    "win_probability": 71.8,
-    "predicted_goals": 3.6,
+    "win_probability": 25,
+    "predicted_goals": 3,
     "success": true
   },
   "game-2027-03-13-CGY-BOS": {
     "win_probability": 24.7,
-    "predicted_goals": 2.99,
+    "predicted_goals": 2.67,
     "success": true
   },
   "game-2027-03-13-NJD-CAR": {
-    "win_probability": 77.3,
+    "win_probability": 66.2,
     "predicted_goals": 3.52,
     "success": true
   },
   "game-2027-03-13-SJS-CBJ": {
-    "win_probability": 56,
-    "predicted_goals": 3.08,
+    "win_probability": 41.9,
+    "predicted_goals": 2.68,
     "success": true
   },
   "game-2027-03-13-CHI-COL": {
@@ -2700,7 +2675,7 @@
     "success": true
   },
   "game-2027-03-13-DAL-LAK": {
-    "win_probability": 30.2,
+    "win_probability": 28.8,
     "predicted_goals": 2.73,
     "success": true
   },
@@ -2710,8 +2685,8 @@
     "success": true
   },
   "game-2027-03-13-MTL-OTT": {
-    "win_probability": 42.4,
-    "predicted_goals": 1.93,
+    "win_probability": 58,
+    "predicted_goals": 1.96,
     "success": true
   },
   "game-2027-03-13-NSH-WPG": {
@@ -2725,23 +2700,23 @@
     "success": true
   },
   "game-2027-03-13-NYR-VEG": {
-    "win_probability": 51.6,
-    "predicted_goals": 3.28,
+    "win_probability": 67.7,
+    "predicted_goals": 3.46,
     "success": true
   },
   "game-2027-03-13-PHI-UTA": {
-    "win_probability": 52.3,
-    "predicted_goals": 2.65,
+    "win_probability": 23.4,
+    "predicted_goals": 1.88,
     "success": true
   },
   "game-2027-03-13-WSH-PIT": {
-    "win_probability": 28.2,
-    "predicted_goals": 2.15,
+    "win_probability": 42.4,
+    "predicted_goals": 2.1,
     "success": true
   },
   "game-2027-03-13-VAN-TOR": {
-    "win_probability": 71.3,
-    "predicted_goals": 3.02,
+    "win_probability": 70.3,
+    "predicted_goals": 2.74,
     "success": true
   },
   "game-2027-03-14-ANA-CHI": {
@@ -2760,13 +2735,13 @@
     "success": true
   },
   "game-2027-03-14-VAN-OTT": {
-    "win_probability": 46.4,
-    "predicted_goals": 2.37,
+    "win_probability": 53.5,
+    "predicted_goals": 2.3,
     "success": true
   },
   "game-2027-03-15-NYI-BOS": {
     "win_probability": 27.9,
-    "predicted_goals": 2.88,
+    "predicted_goals": 2.59,
     "success": true
   },
   "game-2027-03-15-SJS-BUF": {
@@ -2785,38 +2760,38 @@
     "success": true
   },
   "game-2027-03-15-DAL-UTA": {
-    "win_probability": 15.8,
-    "predicted_goals": 2.19,
+    "win_probability": 20.7,
+    "predicted_goals": 1.56,
     "success": true
   },
   "game-2027-03-15-FLA-TOR": {
-    "win_probability": 52.5,
-    "predicted_goals": 2.86,
+    "win_probability": 55.8,
+    "predicted_goals": 2.56,
     "success": true
   },
   "game-2027-03-15-STL-SEA": {
-    "win_probability": 20.9,
-    "predicted_goals": 3.08,
+    "win_probability": 24.2,
+    "predicted_goals": 2.67,
     "success": true
   },
   "game-2027-03-15-TBL-WSH": {
-    "win_probability": 78.3,
-    "predicted_goals": 3.48,
+    "win_probability": 86.8,
+    "predicted_goals": 3.55,
     "success": true
   },
   "game-2027-03-15-WPG-VEG": {
-    "win_probability": 77.2,
-    "predicted_goals": 3.38,
+    "win_probability": 78.7,
+    "predicted_goals": 2.87,
     "success": true
   },
   "game-2027-03-16-CAR-ANA": {
-    "win_probability": 36.5,
-    "predicted_goals": 3.48,
+    "win_probability": 27.8,
+    "predicted_goals": 3.43,
     "success": true
   },
   "game-2027-03-16-PIT-CBJ": {
-    "win_probability": 71.8,
-    "predicted_goals": 3.11,
+    "win_probability": 76.5,
+    "predicted_goals": 2.75,
     "success": true
   },
   "game-2027-03-16-SJS-CHI": {
@@ -2825,17 +2800,17 @@
     "success": true
   },
   "game-2027-03-16-DET-PHI": {
-    "win_probability": 16.5,
-    "predicted_goals": 2.46,
+    "win_probability": 57.2,
+    "predicted_goals": 2.91,
     "success": true
   },
   "game-2027-03-16-FLA-MTL": {
-    "win_probability": 59.9,
-    "predicted_goals": 3.69,
+    "win_probability": 44.9,
+    "predicted_goals": 3.27,
     "success": true
   },
   "game-2027-03-16-WPG-LAK": {
-    "win_probability": 91,
+    "win_probability": 90.4,
     "predicted_goals": 3.47,
     "success": true
   },
@@ -2855,62 +2830,62 @@
     "success": true
   },
   "game-2027-03-17-NSH-VAN": {
-    "win_probability": 49.3,
-    "predicted_goals": 2.24,
+    "win_probability": 72.6,
+    "predicted_goals": 2.43,
     "success": true
   },
   "game-2027-03-17-NYI-WSH": {
-    "win_probability": 77.9,
-    "predicted_goals": 3.57,
+    "win_probability": 85.5,
+    "predicted_goals": 3.68,
     "success": true
   },
   "game-2027-03-17-SEA-VEG": {
-    "win_probability": 44.8,
-    "predicted_goals": 3.17,
+    "win_probability": 54.9,
+    "predicted_goals": 2.86,
     "success": true
   },
   "game-2027-03-17-TBL-TOR": {
-    "win_probability": 44.4,
-    "predicted_goals": 2.52,
+    "win_probability": 74.9,
+    "predicted_goals": 2.68,
     "success": true
   },
   "game-2027-03-18-UTA-ANA": {
-    "win_probability": 87.1,
-    "predicted_goals": 3.22,
+    "win_probability": 85.5,
+    "predicted_goals": 3.27,
     "success": true
   },
   "game-2027-03-18-BOS-PHI": {
-    "win_probability": 43.5,
-    "predicted_goals": 2.53,
+    "win_probability": 77.7,
+    "predicted_goals": 2.94,
     "success": true
   },
   "game-2027-03-18-WSH-BUF": {
-    "win_probability": 50.9,
+    "win_probability": 59.9,
     "predicted_goals": 2.54,
     "success": true
   },
   "game-2027-03-18-CAR-LAK": {
-    "win_probability": 46,
-    "predicted_goals": 2.65,
+    "win_probability": 43.3,
+    "predicted_goals": 2.54,
     "success": true
   },
   "game-2027-03-18-CBJ-DET": {
-    "win_probability": 73.5,
-    "predicted_goals": 3.06,
+    "win_probability": 78.7,
+    "predicted_goals": 2.92,
     "success": true
   },
   "game-2027-03-18-STL-EDM": {
-    "win_probability": 66.3,
-    "predicted_goals": 3.48,
+    "win_probability": 69.6,
+    "predicted_goals": 3.42,
     "success": true
   },
   "game-2027-03-18-FLA-OTT": {
-    "win_probability": 36.5,
-    "predicted_goals": 1.72,
+    "win_probability": 14.6,
+    "predicted_goals": 1.97,
     "success": true
   },
   "game-2027-03-18-TBL-MTL": {
-    "win_probability": 43.5,
+    "win_probability": 43.3,
     "predicted_goals": 3.29,
     "success": true
   },
@@ -2920,8 +2895,8 @@
     "success": true
   },
   "game-2027-03-18-TOR-NYR": {
-    "win_probability": 36,
-    "predicted_goals": 3.4,
+    "win_probability": 60.9,
+    "predicted_goals": 3.47,
     "success": true
   },
   "game-2027-03-18-SJS-WPG": {
@@ -2935,8 +2910,8 @@
     "success": true
   },
   "game-2027-03-19-CHI-UTA": {
-    "win_probability": 52.6,
-    "predicted_goals": 2.68,
+    "win_probability": 33.8,
+    "predicted_goals": 2.2,
     "success": true
   },
   "game-2027-03-19-COL-SEA": {
@@ -2945,8 +2920,8 @@
     "success": true
   },
   "game-2027-03-20-VEG-ANA": {
-    "win_probability": 69.1,
-    "predicted_goals": 3.62,
+    "win_probability": 47.9,
+    "predicted_goals": 3.63,
     "success": true
   },
   "game-2027-03-20-BOS-NSH": {
@@ -2955,18 +2930,18 @@
     "success": true
   },
   "game-2027-03-20-FLA-BUF": {
-    "win_probability": 51.4,
-    "predicted_goals": 2.83,
+    "win_probability": 50.9,
+    "predicted_goals": 3.03,
     "success": true
   },
   "game-2027-03-20-CAR-SJS": {
-    "win_probability": 51.8,
-    "predicted_goals": 3.8,
+    "win_probability": 45.5,
+    "predicted_goals": 3.63,
     "success": true
   },
   "game-2027-03-20-CBJ-WPG": {
-    "win_probability": 56.7,
-    "predicted_goals": 2.7,
+    "win_probability": 56.6,
+    "predicted_goals": 2.69,
     "success": true
   },
   "game-2027-03-20-DAL-EDM": {
@@ -2980,13 +2955,13 @@
     "success": true
   },
   "game-2027-03-20-TOR-NJD": {
-    "win_probability": 60.9,
-    "predicted_goals": 3.64,
+    "win_probability": 65.4,
+    "predicted_goals": 3.53,
     "success": true
   },
   "game-2027-03-20-PHI-NYI": {
-    "win_probability": 63,
-    "predicted_goals": 3.07,
+    "win_probability": 66.1,
+    "predicted_goals": 3.33,
     "success": true
   },
   "game-2027-03-20-PIT-NYR": {
@@ -2995,13 +2970,13 @@
     "success": true
   },
   "game-2027-03-20-TBL-OTT": {
-    "win_probability": 10.1,
-    "predicted_goals": 1.79,
+    "win_probability": 15.7,
+    "predicted_goals": 1.83,
     "success": true
   },
   "game-2027-03-20-STL-VAN": {
-    "win_probability": 46,
-    "predicted_goals": 2.53,
+    "win_probability": 70.7,
+    "predicted_goals": 2.55,
     "success": true
   },
   "game-2027-03-21-BUF-NYI": {
@@ -3010,8 +2985,8 @@
     "success": true
   },
   "game-2027-03-21-STL-CGY": {
-    "win_probability": 33.9,
-    "predicted_goals": 3.57,
+    "win_probability": 25.7,
+    "predicted_goals": 3.2,
     "success": true
   },
   "game-2027-03-21-CHI-COL": {
@@ -3020,23 +2995,23 @@
     "success": true
   },
   "game-2027-03-21-EDM-VAN": {
-    "win_probability": 44.4,
-    "predicted_goals": 3.08,
+    "win_probability": 78.2,
+    "predicted_goals": 3.31,
     "success": true
   },
   "game-2027-03-21-LAK-SEA": {
     "win_probability": 21.4,
-    "predicted_goals": 3.17,
+    "predicted_goals": 3.14,
     "success": true
   },
   "game-2027-03-21-UTA-MIN": {
-    "win_probability": 81.3,
-    "predicted_goals": 2.72,
+    "win_probability": 64.1,
+    "predicted_goals": 2.65,
     "success": true
   },
   "game-2027-03-21-WSH-NYR": {
-    "win_probability": 16.8,
-    "predicted_goals": 3.81,
+    "win_probability": 36.7,
+    "predicted_goals": 3.83,
     "success": true
   },
   "game-2027-03-22-SJS-ANA": {
@@ -3045,23 +3020,23 @@
     "success": true
   },
   "game-2027-03-22-CBJ-PIT": {
-    "win_probability": 74,
-    "predicted_goals": 2.49,
+    "win_probability": 74.2,
+    "predicted_goals": 2.41,
     "success": true
   },
   "game-2027-03-22-TOR-MTL": {
-    "win_probability": 64.6,
-    "predicted_goals": 3.13,
+    "win_probability": 62.8,
+    "predicted_goals": 3.1,
     "success": true
   },
   "game-2027-03-23-BUF-BOS": {
     "win_probability": 20.3,
-    "predicted_goals": 3.22,
+    "predicted_goals": 2.94,
     "success": true
   },
   "game-2027-03-23-CAR-DAL": {
-    "win_probability": 53.7,
-    "predicted_goals": 3.63,
+    "win_probability": 42.1,
+    "predicted_goals": 3.45,
     "success": true
   },
   "game-2027-03-23-EDM-CGY": {
@@ -3075,28 +3050,28 @@
     "success": true
   },
   "game-2027-03-23-UTA-COL": {
-    "win_probability": 97.6,
-    "predicted_goals": 3.76,
+    "win_probability": 96.8,
+    "predicted_goals": 3.95,
     "success": true
   },
   "game-2027-03-23-DET-WSH": {
-    "win_probability": 78,
-    "predicted_goals": 3.54,
+    "win_probability": 85.7,
+    "predicted_goals": 3.53,
     "success": true
   },
   "game-2027-03-23-FLA-TBL": {
-    "win_probability": 65.7,
-    "predicted_goals": 3.27,
+    "win_probability": 34.6,
+    "predicted_goals": 2.88,
     "success": true
   },
   "game-2027-03-23-LAK-VAN": {
-    "win_probability": 30.2,
-    "predicted_goals": 2.19,
+    "win_probability": 71.3,
+    "predicted_goals": 2.51,
     "success": true
   },
   "game-2027-03-23-PHI-NJD": {
-    "win_probability": 70.4,
-    "predicted_goals": 4.41,
+    "win_probability": 49.7,
+    "predicted_goals": 4.3,
     "success": true
   },
   "game-2027-03-23-NYR-NSH": {
@@ -3105,27 +3080,27 @@
     "success": true
   },
   "game-2027-03-23-VEG-SEA": {
-    "win_probability": 20.2,
-    "predicted_goals": 3.49,
+    "win_probability": 17.1,
+    "predicted_goals": 3.34,
     "success": true
   },
   "game-2027-03-23-STL-WPG": {
-    "win_probability": 56,
-    "predicted_goals": 2.86,
+    "win_probability": 57.1,
+    "predicted_goals": 2.78,
     "success": true
   },
   "game-2027-03-24-ANA-SJS": {
-    "win_probability": 89.6,
-    "predicted_goals": 3.91,
+    "win_probability": 89.3,
+    "predicted_goals": 3.94,
     "success": true
   },
   "game-2027-03-24-WSH-DET": {
-    "win_probability": 66,
-    "predicted_goals": 3.74,
+    "win_probability": 80.8,
+    "predicted_goals": 3.78,
     "success": true
   },
   "game-2027-03-24-OTT-MTL": {
-    "win_probability": 75.2,
+    "win_probability": 74.1,
     "predicted_goals": 3.59,
     "success": true
   },
@@ -3136,27 +3111,27 @@
   },
   "game-2027-03-25-OTT-BOS": {
     "win_probability": 26.5,
-    "predicted_goals": 3.43,
+    "predicted_goals": 3.12,
     "success": true
   },
   "game-2027-03-25-TOR-BUF": {
-    "win_probability": 41.4,
-    "predicted_goals": 2.23,
+    "win_probability": 49.6,
+    "predicted_goals": 2.24,
     "success": true
   },
   "game-2027-03-25-DAL-CAR": {
-    "win_probability": 53.3,
-    "predicted_goals": 3.56,
+    "win_probability": 38.3,
+    "predicted_goals": 3.45,
     "success": true
   },
   "game-2027-03-25-CHI-CBJ": {
-    "win_probability": 47.1,
-    "predicted_goals": 3.09,
+    "win_probability": 57.4,
+    "predicted_goals": 3.03,
     "success": true
   },
   "game-2027-03-25-LAK-CGY": {
     "win_probability": 39.4,
-    "predicted_goals": 3.76,
+    "predicted_goals": 3.74,
     "success": true
   },
   "game-2027-03-25-COL-WPG": {
@@ -3170,8 +3145,8 @@
     "success": true
   },
   "game-2027-03-25-NYR-FLA": {
-    "win_probability": 56.4,
-    "predicted_goals": 2.71,
+    "win_probability": 70,
+    "predicted_goals": 3.76,
     "success": true
   },
   "game-2027-03-25-NJD-PIT": {
@@ -3180,23 +3155,23 @@
     "success": true
   },
   "game-2027-03-25-NYI-STL": {
-    "win_probability": 82.2,
-    "predicted_goals": 2.43,
+    "win_probability": 38.2,
+    "predicted_goals": 2.98,
     "success": true
   },
   "game-2027-03-25-PHI-TBL": {
-    "win_probability": 81.2,
-    "predicted_goals": 3.07,
+    "win_probability": 53.9,
+    "predicted_goals": 3.18,
     "success": true
   },
   "game-2027-03-25-VEG-VAN": {
-    "win_probability": 14.6,
-    "predicted_goals": 2.37,
+    "win_probability": 56.8,
+    "predicted_goals": 2.55,
     "success": true
   },
   "game-2027-03-26-BOS-WSH": {
-    "win_probability": 79.3,
-    "predicted_goals": 2.82,
+    "win_probability": 91.2,
+    "predicted_goals": 3.15,
     "success": true
   },
   "game-2027-03-26-NSH-CHI": {
@@ -3205,28 +3180,28 @@
     "success": true
   },
   "game-2027-03-26-SJS-UTA": {
-    "win_probability": 18.3,
-    "predicted_goals": 1.84,
+    "win_probability": 20.5,
+    "predicted_goals": 2.01,
     "success": true
   },
   "game-2027-03-27-ANA-VAN": {
-    "win_probability": 26.7,
-    "predicted_goals": 2.15,
+    "win_probability": 74,
+    "predicted_goals": 2.29,
     "success": true
   },
   "game-2027-03-27-CAR-PIT": {
-    "win_probability": 32,
-    "predicted_goals": 1.94,
+    "win_probability": 29.3,
+    "predicted_goals": 1.72,
     "success": true
   },
   "game-2027-03-27-STL-CBJ": {
-    "win_probability": 73.1,
-    "predicted_goals": 3.32,
+    "win_probability": 72.2,
+    "predicted_goals": 2.72,
     "success": true
   },
   "game-2027-03-27-VEG-CGY": {
-    "win_probability": 25.8,
-    "predicted_goals": 3.14,
+    "win_probability": 30.8,
+    "predicted_goals": 3.07,
     "success": true
   },
   "game-2027-03-27-WPG-COL": {
@@ -3250,8 +3225,8 @@
     "success": true
   },
   "game-2027-03-27-PHI-FLA": {
-    "win_probability": 75.3,
-    "predicted_goals": 2.45,
+    "win_probability": 47.2,
+    "predicted_goals": 3.52,
     "success": true
   },
   "game-2027-03-27-SEA-MIN": {
@@ -3270,13 +3245,13 @@
     "success": true
   },
   "game-2027-03-27-OTT-TOR": {
-    "win_probability": 56.4,
-    "predicted_goals": 2.77,
+    "win_probability": 74.2,
+    "predicted_goals": 2.78,
     "success": true
   },
   "game-2027-03-28-BUF-STL": {
-    "win_probability": 84.7,
-    "predicted_goals": 2.65,
+    "win_probability": 34.5,
+    "predicted_goals": 2.95,
     "success": true
   },
   "game-2027-03-28-SEA-CHI": {
@@ -3285,28 +3260,28 @@
     "success": true
   },
   "game-2027-03-28-DET-MTL": {
-    "win_probability": 39.4,
+    "win_probability": 41.4,
     "predicted_goals": 3.39,
     "success": true
   },
   "game-2027-03-28-WSH-TOR": {
-    "win_probability": 37.4,
-    "predicted_goals": 3.46,
+    "win_probability": 71.7,
+    "predicted_goals": 3.22,
     "success": true
   },
   "game-2027-03-29-CAR-NJD": {
-    "win_probability": 26.5,
-    "predicted_goals": 3.85,
+    "win_probability": 20.8,
+    "predicted_goals": 3.84,
     "success": true
   },
   "game-2027-03-29-COL-SJS": {
-    "win_probability": 49.7,
-    "predicted_goals": 3.98,
+    "win_probability": 48.8,
+    "predicted_goals": 4.02,
     "success": true
   },
   "game-2027-03-29-VAN-LAK": {
-    "win_probability": 93.9,
-    "predicted_goals": 3.53,
+    "win_probability": 84.6,
+    "predicted_goals": 3.44,
     "success": true
   },
   "game-2027-03-29-MIN-NYR": {
@@ -3321,7 +3296,7 @@
   },
   "game-2027-03-30-MTL-BOS": {
     "win_probability": 22.1,
-    "predicted_goals": 3.1,
+    "predicted_goals": 2.84,
     "success": true
   },
   "game-2027-03-30-BUF-NSH": {
@@ -3330,13 +3305,13 @@
     "success": true
   },
   "game-2027-03-30-CAR-NYI": {
-    "win_probability": 71.6,
-    "predicted_goals": 3.05,
+    "win_probability": 73,
+    "predicted_goals": 3.01,
     "success": true
   },
   "game-2027-03-30-CBJ-FLA": {
-    "win_probability": 82.5,
-    "predicted_goals": 2.17,
+    "win_probability": 54.5,
+    "predicted_goals": 3.66,
     "success": true
   },
   "game-2027-03-30-CGY-DAL": {
@@ -3345,8 +3320,8 @@
     "success": true
   },
   "game-2027-03-30-CHI-WSH": {
-    "win_probability": 85.3,
-    "predicted_goals": 3.25,
+    "win_probability": 87.6,
+    "predicted_goals": 3.32,
     "success": true
   },
   "game-2027-03-30-OTT-DET": {
@@ -3355,18 +3330,18 @@
     "success": true
   },
   "game-2027-03-30-PIT-PHI": {
-    "win_probability": 39.5,
-    "predicted_goals": 2.48,
+    "win_probability": 87.1,
+    "predicted_goals": 3.35,
     "success": true
   },
   "game-2027-03-30-UTA-SEA": {
-    "win_probability": 12.7,
-    "predicted_goals": 3.19,
+    "win_probability": 12.2,
+    "predicted_goals": 2.89,
     "success": true
   },
   "game-2027-03-30-TOR-TBL": {
-    "win_probability": 47.2,
-    "predicted_goals": 2.64,
+    "win_probability": 53.7,
+    "predicted_goals": 2.77,
     "success": true
   },
   "game-2027-03-31-SJS-EDM": {
@@ -3375,7 +3350,7 @@
     "success": true
   },
   "game-2027-03-31-WPG-LAK": {
-    "win_probability": 91,
+    "win_probability": 90.4,
     "predicted_goals": 3.47,
     "success": true
   },
@@ -3385,13 +3360,13 @@
     "success": true
   },
   "game-2027-03-31-VAN-VEG": {
-    "win_probability": 88.2,
-    "predicted_goals": 3.52,
+    "win_probability": 73.7,
+    "predicted_goals": 3.32,
     "success": true
   },
   "game-2027-04-01-ANA-UTA": {
-    "win_probability": 53.1,
-    "predicted_goals": 2.16,
+    "win_probability": 28.1,
+    "predicted_goals": 1.65,
     "success": true
   },
   "game-2027-04-01-BOS-BUF": {
@@ -3401,12 +3376,12 @@
   },
   "game-2027-04-01-CBJ-TBL": {
     "win_probability": 61.8,
-    "predicted_goals": 2.44,
+    "predicted_goals": 2.29,
     "success": true
   },
   "game-2027-04-01-CGY-STL": {
-    "win_probability": 87.8,
-    "predicted_goals": 2.93,
+    "win_probability": 42.1,
+    "predicted_goals": 2.65,
     "success": true
   },
   "game-2027-04-01-CHI-NSH": {
@@ -3415,12 +3390,12 @@
     "success": true
   },
   "game-2027-04-01-TOR-FLA": {
-    "win_probability": 60.9,
-    "predicted_goals": 2.22,
+    "win_probability": 52.2,
+    "predicted_goals": 3.65,
     "success": true
   },
   "game-2027-04-01-NYR-MTL": {
-    "win_probability": 63.1,
+    "win_probability": 65.1,
     "predicted_goals": 3.34,
     "success": true
   },
@@ -3430,13 +3405,13 @@
     "success": true
   },
   "game-2027-04-01-WSH-PHI": {
-    "win_probability": 19.4,
-    "predicted_goals": 2.35,
+    "win_probability": 57.2,
+    "predicted_goals": 2.76,
     "success": true
   },
   "game-2027-04-02-CAR-DET": {
-    "win_probability": 63.6,
-    "predicted_goals": 3.4,
+    "win_probability": 60.9,
+    "predicted_goals": 3.37,
     "success": true
   },
   "game-2027-04-02-LAK-COL": {
@@ -3450,8 +3425,8 @@
     "success": true
   },
   "game-2027-04-02-EDM-VEG": {
-    "win_probability": 35.1,
-    "predicted_goals": 3.52,
+    "win_probability": 33.3,
+    "predicted_goals": 3.12,
     "success": true
   },
   "game-2027-04-02-OTT-NYI": {
@@ -3466,22 +3441,22 @@
   },
   "game-2027-04-03-TBL-BOS": {
     "win_probability": 25.3,
-    "predicted_goals": 2.88,
+    "predicted_goals": 2.62,
     "success": true
   },
   "game-2027-04-03-BUF-TOR": {
-    "win_probability": 55.4,
-    "predicted_goals": 3.03,
+    "win_probability": 81.2,
+    "predicted_goals": 2.85,
     "success": true
   },
   "game-2027-04-03-NJD-CAR": {
-    "win_probability": 77.3,
+    "win_probability": 66.2,
     "predicted_goals": 3.52,
     "success": true
   },
   "game-2027-04-03-CBJ-WSH": {
-    "win_probability": 91.7,
-    "predicted_goals": 3.43,
+    "win_probability": 95.3,
+    "predicted_goals": 3.51,
     "success": true
   },
   "game-2027-04-03-CGY-NSH": {
@@ -3495,18 +3470,18 @@
     "success": true
   },
   "game-2027-04-03-FLA-NYR": {
-    "win_probability": 59,
-    "predicted_goals": 3.6,
+    "win_probability": 53.3,
+    "predicted_goals": 3.41,
     "success": true
   },
   "game-2027-04-03-STL-LAK": {
-    "win_probability": 79.9,
-    "predicted_goals": 4,
+    "win_probability": 70.7,
+    "predicted_goals": 3.47,
     "success": true
   },
   "game-2027-04-03-PHI-PIT": {
-    "win_probability": 68.2,
-    "predicted_goals": 2.31,
+    "win_probability": 50.9,
+    "predicted_goals": 2.3,
     "success": true
   },
   "game-2027-04-03-WPG-SEA": {
@@ -3515,13 +3490,13 @@
     "success": true
   },
   "game-2027-04-03-SJS-VAN": {
-    "win_probability": 13.6,
-    "predicted_goals": 2.24,
+    "win_probability": 56.6,
+    "predicted_goals": 2.32,
     "success": true
   },
   "game-2027-04-03-VEG-UTA": {
-    "win_probability": 18.9,
-    "predicted_goals": 1.95,
+    "win_probability": 21.2,
+    "predicted_goals": 1.38,
     "success": true
   },
   "game-2027-04-04-COL-MIN": {
@@ -3530,13 +3505,13 @@
     "success": true
   },
   "game-2027-04-04-DET-OTT": {
-    "win_probability": 14.4,
-    "predicted_goals": 2.31,
+    "win_probability": 19.6,
+    "predicted_goals": 2.32,
     "success": true
   },
   "game-2027-04-04-FLA-NJD": {
-    "win_probability": 49.6,
-    "predicted_goals": 4.38,
+    "win_probability": 42.3,
+    "predicted_goals": 4.23,
     "success": true
   },
   "game-2027-04-04-MTL-NYI": {
@@ -3545,18 +3520,18 @@
     "success": true
   },
   "game-2027-04-04-PIT-WSH": {
-    "win_probability": 84.5,
-    "predicted_goals": 3.55,
+    "win_probability": 93,
+    "predicted_goals": 3.88,
     "success": true
   },
   "game-2027-04-04-STL-SJS": {
-    "win_probability": 85.2,
-    "predicted_goals": 3.87,
+    "win_probability": 87.1,
+    "predicted_goals": 3.64,
     "success": true
   },
   "game-2027-04-05-BOS-TOR": {
-    "win_probability": 41.9,
-    "predicted_goals": 2.98,
+    "win_probability": 48.8,
+    "predicted_goals": 3.19,
     "success": true
   },
   "game-2027-04-05-TBL-BUF": {
@@ -3565,8 +3540,8 @@
     "success": true
   },
   "game-2027-04-05-PHI-CAR": {
-    "win_probability": 82.9,
-    "predicted_goals": 4,
+    "win_probability": 53,
+    "predicted_goals": 3.69,
     "success": true
   },
   "game-2027-04-05-CGY-EDM": {
@@ -3580,18 +3555,18 @@
     "success": true
   },
   "game-2027-04-05-WPG-UTA": {
-    "win_probability": 46.2,
-    "predicted_goals": 2.34,
+    "win_probability": 32.1,
+    "predicted_goals": 1.87,
     "success": true
   },
   "game-2027-04-06-LAK-ANA": {
     "win_probability": 74.5,
-    "predicted_goals": 3.8,
+    "predicted_goals": 3.69,
     "success": true
   },
   "game-2027-04-06-WSH-CBJ": {
-    "win_probability": 51.5,
-    "predicted_goals": 3.09,
+    "win_probability": 54.2,
+    "predicted_goals": 2.67,
     "success": true
   },
   "game-2027-04-06-CHI-MIN": {
@@ -3600,8 +3575,8 @@
     "success": true
   },
   "game-2027-04-06-COL-VAN": {
-    "win_probability": 10.1,
-    "predicted_goals": 2.39,
+    "win_probability": 34.5,
+    "predicted_goals": 2.77,
     "success": true
   },
   "game-2027-04-06-DET-NYI": {
@@ -3610,8 +3585,8 @@
     "success": true
   },
   "game-2027-04-06-MTL-FLA": {
-    "win_probability": 65.8,
-    "predicted_goals": 2.41,
+    "win_probability": 52.8,
+    "predicted_goals": 3.67,
     "success": true
   },
   "game-2027-04-06-TBL-NJD": {
@@ -3630,8 +3605,8 @@
     "success": true
   },
   "game-2027-04-06-STL-VEG": {
-    "win_probability": 55.7,
-    "predicted_goals": 3.65,
+    "win_probability": 66,
+    "predicted_goals": 3.3,
     "success": true
   },
   "game-2027-04-07-BOS-BUF": {
@@ -3640,13 +3615,13 @@
     "success": true
   },
   "game-2027-04-07-OTT-CAR": {
-    "win_probability": 81.5,
-    "predicted_goals": 4.08,
+    "win_probability": 62.9,
+    "predicted_goals": 3.92,
     "success": true
   },
   "game-2027-04-07-DAL-UTA": {
-    "win_probability": 15.8,
-    "predicted_goals": 2.19,
+    "win_probability": 20.7,
+    "predicted_goals": 1.56,
     "success": true
   },
   "game-2027-04-07-EDM-WPG": {
@@ -3655,8 +3630,8 @@
     "success": true
   },
   "game-2027-04-08-PHI-CBJ": {
-    "win_probability": 72.6,
-    "predicted_goals": 3.09,
+    "win_probability": 60.7,
+    "predicted_goals": 3,
     "success": true
   },
   "game-2027-04-08-COL-CGY": {
@@ -3670,13 +3645,13 @@
     "success": true
   },
   "game-2027-04-08-VEG-LAK": {
-    "win_probability": 44.1,
-    "predicted_goals": 3.02,
+    "win_probability": 30.6,
+    "predicted_goals": 2.63,
     "success": true
   },
   "game-2027-04-08-MIN-SJS": {
-    "win_probability": 83.2,
-    "predicted_goals": 3.97,
+    "win_probability": 82.7,
+    "predicted_goals": 4.01,
     "success": true
   },
   "game-2027-04-08-MTL-TBL": {
@@ -3690,23 +3665,23 @@
     "success": true
   },
   "game-2027-04-08-WSH-OTT": {
-    "win_probability": 15.3,
-    "predicted_goals": 1.71,
+    "win_probability": 39.1,
+    "predicted_goals": 1.61,
     "success": true
   },
   "game-2027-04-08-SEA-STL": {
-    "win_probability": 58.9,
-    "predicted_goals": 3.42,
+    "win_probability": 25.5,
+    "predicted_goals": 2.99,
     "success": true
   },
   "game-2027-04-09-BOS-FLA": {
-    "win_probability": 69.6,
-    "predicted_goals": 2.44,
+    "win_probability": 53.9,
+    "predicted_goals": 3.41,
     "success": true
   },
   "game-2027-04-09-UTA-DAL": {
-    "win_probability": 70.3,
-    "predicted_goals": 4.02,
+    "win_probability": 75.9,
+    "predicted_goals": 3.8,
     "success": true
   },
   "game-2027-04-09-PIT-DET": {
@@ -3715,13 +3690,13 @@
     "success": true
   },
   "game-2027-04-09-VAN-WPG": {
-    "win_probability": 63,
-    "predicted_goals": 3.03,
+    "win_probability": 58.5,
+    "predicted_goals": 2.74,
     "success": true
   },
   "game-2027-04-10-ANA-SJS": {
-    "win_probability": 89.6,
-    "predicted_goals": 3.91,
+    "win_probability": 89.3,
+    "predicted_goals": 3.94,
     "success": true
   },
   "game-2027-04-10-BOS-TBL": {
@@ -3735,18 +3710,18 @@
     "success": true
   },
   "game-2027-04-10-CAR-FLA": {
-    "win_probability": 43.8,
-    "predicted_goals": 1.99,
+    "win_probability": 28.9,
+    "predicted_goals": 3.2,
     "success": true
   },
   "game-2027-04-10-CBJ-NYI": {
     "win_probability": 57.6,
-    "predicted_goals": 2.99,
+    "predicted_goals": 2.88,
     "success": true
   },
   "game-2027-04-10-VAN-CGY": {
-    "win_probability": 59.9,
-    "predicted_goals": 3.45,
+    "win_probability": 38.2,
+    "predicted_goals": 3.38,
     "success": true
   },
   "game-2027-04-10-SEA-CHI": {
@@ -3770,13 +3745,13 @@
     "success": true
   },
   "game-2027-04-10-LAK-VEG": {
-    "win_probability": 52.5,
-    "predicted_goals": 3.34,
+    "win_probability": 46.3,
+    "predicted_goals": 3.24,
     "success": true
   },
   "game-2027-04-10-MTL-OTT": {
-    "win_probability": 42.4,
-    "predicted_goals": 1.93,
+    "win_probability": 58,
+    "predicted_goals": 1.96,
     "success": true
   },
   "game-2027-04-10-PIT-NJD": {
@@ -3785,18 +3760,18 @@
     "success": true
   },
   "game-2027-04-10-TOR-NYR": {
-    "win_probability": 36,
-    "predicted_goals": 3.4,
+    "win_probability": 60.9,
+    "predicted_goals": 3.47,
     "success": true
   },
   "game-2027-04-10-WSH-PHI": {
-    "win_probability": 19.4,
-    "predicted_goals": 2.35,
+    "win_probability": 57.2,
+    "predicted_goals": 2.76,
     "success": true
   },
   "game-2027-04-10-UTA-STL": {
-    "win_probability": 83.7,
-    "predicted_goals": 2.62,
+    "win_probability": 40.1,
+    "predicted_goals": 2.92,
     "success": true
   }
 }
